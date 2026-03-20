@@ -1,0 +1,964 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Subject Personal Pronouns",
+      "focus": "In inglese il soggetto va sempre espresso: I, you, he, she, it, we, you, they. A differenza dell'italiano, dove il soggetto è facoltativo, in inglese è sempre necessario per rendere chiaro chi sta compiendo l'azione.",
+      "deepDive": [
+        "I è sempre maiuscolo, anche in mezzo alla frase.",
+        "He e she si usano per persone; it per cose, animali o idee, salvo quando l'animale viene trattato come persona.",
+        "You vale sia singolare sia plurale: il numero si capisce dal contesto.",
+        "Errore tipico da evitare: omettere il soggetto (es. 'Works in Rome'). In inglese standard non va bene."
+      ],
+      "examples": [
+        "I work in a cafe.",
+        "She studies every evening.",
+        "It is cold today.",
+        "They live near the station."
+      ],
+      "drills": [
+        {
+          "question": "Completa: ___ am tired.",
+          "options": [
+            "I",
+            "She",
+            "They"
+          ],
+          "answer": "I"
+        },
+        {
+          "question": "Completa: ___ works in a restaurant.",
+          "options": [
+            "I",
+            "He",
+            "They"
+          ],
+          "answer": "He"
+        },
+        {
+          "question": "Completa: ___ are friends.",
+          "options": [
+            "We",
+            "He",
+            "She"
+          ],
+          "answer": "We"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Works in Rome.",
+            "He works in Rome.",
+            "He work in Rome."
+          ],
+          "answer": "He works in Rome."
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "They works here.",
+            "They work here.",
+            "They working here."
+          ],
+          "answer": "They work here."
+        },
+        {
+          "question": "Quale frase è sbagliata?",
+          "options": [
+            "She works here.",
+            "They work here.",
+            "He work here."
+          ],
+          "answer": "He work here."
+        },
+        {
+          "question": "Traduci: Io lavoro.",
+          "options": [
+            "I work",
+            "Me work",
+            "I working"
+          ],
+          "answer": "I work"
+        },
+        {
+          "question": "Traduci: Lui lavora.",
+          "options": [
+            "He work",
+            "He works",
+            "Him works"
+          ],
+          "answer": "He works"
+        },
+        {
+          "question": "Completa: ___ work in the morning.",
+          "options": [
+            "They",
+            "She",
+            "He"
+          ],
+          "answer": "They"
+        },
+        {
+          "question": "Completa: ___ is my friend.",
+          "options": [
+            "He",
+            "Them",
+            "They"
+          ],
+          "answer": "He"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Possessive Adjectives and Pronouns",
+      "focus": "Gli aggettivi possessivi (my, your, his, her, its, our, their) sono seguiti dal nome. I pronomi possessivi (mine, yours, his, hers, ours, theirs) sostituiscono il nome.",
+      "deepDive": [
+        "Aggettivo possessivo: va sempre con un sostantivo (my book, our class).",
+        "Pronome possessivo: sostituisce il sostantivo gia noto (This book is mine).",
+        "In inglese queste forme non concordano con il nome posseduto ma con il possessore.",
+        "His e its restano uguali come aggettivo/pronome, mentre her -> hers, our -> ours."
+      ],
+      "examples": [
+        "This is my pen.",
+        "These are our friends.",
+        "That bag is hers.",
+        "The problem is theirs."
+      ],
+      "drills": [
+        {
+          "question": "Scegli la forma corretta:",
+          "options": [
+            "This is mine car.",
+            "This is my car.",
+            "This is me car."
+          ],
+          "answer": "This is my car."
+        },
+        {
+          "question": "Completa: This laptop is ___.",
+          "options": [
+            "my",
+            "mine",
+            "me"
+          ],
+          "answer": "mine"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Definite Article: THE",
+      "focus": "The è l'articolo determinativo unico inglese: non cambia per genere o numero e indica qualcosa di specifico o gia noto nel contesto.",
+      "deepDive": [
+        "Si usa quando interlocutore e parlante possono identificare chiaramente ciò di cui si parla.",
+        "Di norma non si usa con nomi propri di nazione (France), lingue (English) o pasti in senso generale (dinner).",
+        "Pronuncia: /thi/ davanti a suono vocalico e /the/ davanti a suono consonantico.",
+        "Con nomi gia menzionati, the aiuta a distinguere 'uno qualsiasi' da 'quello preciso'."
+      ],
+      "examples": [
+        "The boy is my cousin.",
+        "The girls are in the garden.",
+        "I like dogs. (generico, senza the)",
+        "Dinner is ready. (pasto generico)"
+      ],
+      "drills": [
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The France is beautiful.",
+            "France is beautiful.",
+            "The french is difficult."
+          ],
+          "answer": "France is beautiful."
+        },
+        {
+          "question": "Completa: ___ apple on the table is red.",
+          "options": [
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": "The"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Interrogative Pronouns",
+      "focus": "I pronomi/interrogativi introducono domande mirate: persona, cosa, scelta, luogo, tempo, modo e possesso.",
+      "deepDive": [
+        "Who chiede informazioni su persone; where su luogo; when su tempo.",
+        "What è domanda aperta (risposte molteplici), which è scelta tra opzioni delimitate.",
+        "Whose chiede a chi appartiene qualcosa (possesso).",
+        "How introduce domande su modo, condizione, quantita (how much/how many)."
+      ],
+      "examples": [
+        "Who is your teacher?",
+        "What are you doing?",
+        "Which jacket do you prefer?",
+        "Whose phone is this?"
+      ],
+      "drills": [
+        {
+          "question": "Scegli il pronome giusto: ___ car is this?",
+          "options": [
+            "Whose",
+            "Who",
+            "How"
+          ],
+          "answer": "Whose"
+        },
+        {
+          "question": "Scelta tra 3 pizze: ___ one do you want?",
+          "options": [
+            "What",
+            "Which",
+            "Where"
+          ],
+          "answer": "Which"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Noun Plurals",
+      "focus": "Il plurale inglese segue una regola base (-s), ma include trasformazioni ortografiche frequenti e una lista di irregolari da memorizzare.",
+      "deepDive": [
+        "Regola base: book -> books; con suoni sibilanti aggiungi -es (box -> boxes).",
+        "Con consonante + y: y -> ies (baby -> babies); con vocale + y resta -s (boy -> boys).",
+        "Alcuni nomi in -f/-fe fanno -ves (knife -> knives), ma non tutti.",
+        "Irregolari comuni: man -> men, woman -> women, child -> children."
+      ],
+      "examples": [
+        "One book, two books.",
+        "One class, three classes.",
+        "One baby, two babies.",
+        "One woman, two women."
+      ],
+      "drills": [
+        {
+          "question": "Plurale corretto di 'city':",
+          "options": [
+            "citys",
+            "cities",
+            "citis"
+          ],
+          "answer": "cities"
+        },
+        {
+          "question": "Plurale corretto di 'child':",
+          "options": [
+            "childs",
+            "children",
+            "childes"
+          ],
+          "answer": "children"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Demonstratives",
+      "focus": "I dimostrativi indicano distanza e numero: this/these per vicino, that/those per lontano.",
+      "deepDive": [
+        "This e that sono singolari; these e those plurali.",
+        "Possono accompagnare un nome (this book) o sostituirlo (I like this).",
+        "One/ones evita ripetizioni: this one, those ones.",
+        "Si usano anche in senso figurato per vicinanza/lontananza psicologica o discorsiva."
+      ],
+      "examples": [
+        "This is my seat.",
+        "Those shoes are expensive.",
+        "I like this one.",
+        "These books are mine."
+      ],
+      "drills": [
+        {
+          "question": "Plurale di 'that book':",
+          "options": [
+            "those books",
+            "these books",
+            "that books"
+          ],
+          "answer": "those books"
+        },
+        {
+          "question": "Quale indica vicino singolare?",
+          "options": [
+            "this",
+            "those",
+            "these"
+          ],
+          "answer": "this"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "To be - Simple Present",
+      "focus": "Il verbo to be al presente si coniuga con am/is/are. È fondamentale per descrivere identita, stato, professione, luogo e caratteristiche.",
+      "deepDive": [
+        "Forme base: I am, you are, he/she/it is, we/they are.",
+        "Interrogativa con inversione: Are you ready? Is she at home?",
+        "Negativa con not: is not/isn't, are not/aren't.",
+        "Errore tipico: usare do/does con to be (es. 'Do you are...?')."
+      ],
+      "examples": [
+        "I am late.",
+        "She is very kind.",
+        "Are they at home?",
+        "We are not ready."
+      ],
+      "drills": [
+        {
+          "question": "Frase corretta:",
+          "options": [
+            "She are happy.",
+            "She is happy.",
+            "She am happy."
+          ],
+          "answer": "She is happy."
+        },
+        {
+          "question": "Domanda corretta:",
+          "options": [
+            "You are ready?",
+            "Are you ready?",
+            "Do you are ready?"
+          ],
+          "answer": "Are you ready?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "There is / There are",
+      "focus": "There is / there are serve a dire che qualcosa esiste o si trova in un luogo: si sceglie in base al numero del nome che segue.",
+      "deepDive": [
+        "Singolare: there is + nome singolare; plurale: there are + nome plurale.",
+        "Negativa: there isn't / there aren't.",
+        "Interrogativa: Is there...? Are there...?",
+        "Con quantificatori: Is there any...? Are there any...?"
+      ],
+      "examples": [
+        "There is a pen on the desk.",
+        "There are two windows.",
+        "Is there any milk?",
+        "There aren't students here."
+      ],
+      "drills": [
+        {
+          "question": "Completa: ___ a restaurant nearby.",
+          "options": [
+            "There is",
+            "There are",
+            "Is there"
+          ],
+          "answer": "There is"
+        },
+        {
+          "question": "Frase corretta:",
+          "options": [
+            "There is three books.",
+            "There are three books.",
+            "There are a book."
+          ],
+          "answer": "There are three books."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Verb Tenses Overview",
+      "focus": "In inglese il tempo verbale si sceglie per valore e contesto, non con traduzione parola per parola dall'italiano.",
+      "deepDive": [
+        "Lo stesso presente italiano puo diventare Simple Present o Present Continuous.",
+        "Chiediti sempre: è un'abitudine, un'azione in corso, un'esperienza o un fatto concluso?",
+        "Gli indicatori temporali (now, every day, last year, already) aiutano a scegliere.",
+        "Obiettivo: capire il significato comunicativo, non fare calchi dall'italiano."
+      ],
+      "examples": [
+        "What are you doing? (adesso)",
+        "What do you do? (professione/abitudine)",
+        "I've read that book. (esperienza)",
+        "I read that book last summer. (passato chiuso)"
+      ],
+      "drills": [
+        {
+          "question": "Azione in corso ora:",
+          "options": [
+            "What do you do?",
+            "What are you doing?",
+            "What did you do?"
+          ],
+          "answer": "What are you doing?"
+        },
+        {
+          "question": "Abitudine lavorativa:",
+          "options": [
+            "I am working in a bank.",
+            "I work in a bank.",
+            "I worked in a bank now."
+          ],
+          "answer": "I work in a bank."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Simple Present",
+      "focus": "Il Simple Present esprime abitudini, routine, fatti generali e verita stabili; non descrive di norma azioni in svolgimento adesso.",
+      "deepDive": [
+        "Alla terza persona singolare aggiungi -s/-es: he works, she watches.",
+        "Negativa/interrogativa con do/does: Do you work? He doesn't work.",
+        "Avverbi di frequenza tipici: always, usually, often, sometimes, never.",
+        "Con verbi di stato (know, like, need) si preferisce spesso il Simple Present."
+      ],
+      "examples": [
+        "I live in Italy.",
+        "He works on Mondays.",
+        "Do you like coffee?",
+        "She doesn't drive."
+      ],
+      "drills": [
+        {
+          "question": "Quale è corretta?",
+          "options": [
+            "He work every day.",
+            "He works every day.",
+            "He is work every day."
+          ],
+          "answer": "He works every day."
+        },
+        {
+          "question": "Negativa corretta:",
+          "options": [
+            "She don't like tea.",
+            "She doesn't likes tea.",
+            "She doesn't like tea."
+          ],
+          "answer": "She doesn't like tea."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "To like (+ -ing / + to infinitive)",
+      "focus": "Con like puoi usare sia -ing sia to + infinito: spesso il significato è vicino, ma -ing suona piu generale e to-infinitive puo suonare piu situazionale.",
+      "deepDive": [
+        "Like + -ing: preferenza abituale o gusto generale (I like reading).",
+        "Like + to + verbo: tendenza o scelta in una situazione tipo (I like to read before bed).",
+        "La coniugazione resta quella del Simple Present: I like / she likes.",
+        "Errore tipico: usare forma continua non necessaria (I am liking) in contesti standard."
+      ],
+      "examples": [
+        "I like dancing.",
+        "She likes to run in the morning.",
+        "Do you like cooking?",
+        "He doesn't like to drive at night."
+      ],
+      "drills": [
+        {
+          "question": "Gusto generale:",
+          "options": [
+            "I like to dance now.",
+            "I like dancing.",
+            "I am liking dance."
+          ],
+          "answer": "I like dancing."
+        },
+        {
+          "question": "3a persona corretta:",
+          "options": [
+            "She like music.",
+            "She likes music.",
+            "She liking music."
+          ],
+          "answer": "She likes music."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Present Continuous (Basic Use)",
+      "focus": "Il Present Continuous (to be + verbo in -ing) descrive azioni in corso ora, situazioni temporanee e programmi gia organizzati nel futuro vicino.",
+      "deepDive": [
+        "Struttura: soggetto + am/is/are + verbo-ing.",
+        "Negativa: am/is/are + not + verbo-ing.",
+        "Interrogativa con inversione di to be: Are you working?",
+        "Marker tipici: now, at the moment, today, this week (se temporaneo)."
+      ],
+      "examples": [
+        "I am writing an email.",
+        "They are studying now.",
+        "Is he sleeping?",
+        "She isn't listening."
+      ],
+      "drills": [
+        {
+          "question": "Forma corretta:",
+          "options": [
+            "She is work now.",
+            "She is working now.",
+            "She works nowing."
+          ],
+          "answer": "She is working now."
+        },
+        {
+          "question": "Domanda corretta:",
+          "options": [
+            "Are you coming?",
+            "Do you coming?",
+            "You are coming?"
+          ],
+          "answer": "Are you coming?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Do/Make and Say/Tell",
+      "focus": "Do e make non sono intercambiabili: do riguarda attivita/compiti, make produzione o risultato. Say e tell distinguono contenuto e destinatario.",
+      "deepDive": [
+        "Do: azioni generiche, routine o compiti (do homework, do the dishes).",
+        "Make: creare/produrre/causare un risultato (make a cake, make a decision).",
+        "Say introduce cio che viene detto; tell richiede spesso una persona (tell me the truth).",
+        "Collocazioni fisse vanno imparate come blocchi lessicali."
+      ],
+      "examples": [
+        "I do my homework every day.",
+        "She made a cake.",
+        "He said he was tired.",
+        "Tell me the truth."
+      ],
+      "drills": [
+        {
+          "question": "Scelta corretta:",
+          "options": [
+            "make homework",
+            "do homework",
+            "say homework"
+          ],
+          "answer": "do homework"
+        },
+        {
+          "question": "Scelta corretta:",
+          "options": [
+            "say me the truth",
+            "tell me the truth",
+            "make me the truth"
+          ],
+          "answer": "tell me the truth"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "To be - Simple Past",
+      "focus": "Nel Simple Past, to be diventa was/were e serve per stati, identita, posizione e descrizioni riferite a un momento passato.",
+      "deepDive": [
+        "Was: I/he/she/it. Were: you/we/they.",
+        "Negativa: was not (wasn't), were not (weren't).",
+        "Interrogativa: Was he...? Were they...?",
+        "Con to be al passato non si usa did nelle domande/negative."
+      ],
+      "examples": [
+        "I was at home.",
+        "They were late.",
+        "Was she your teacher?",
+        "We weren't ready."
+      ],
+      "drills": [
+        {
+          "question": "Completa: They ___ happy yesterday.",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": "were"
+        },
+        {
+          "question": "Frase corretta:",
+          "options": [
+            "I were tired.",
+            "I was tired.",
+            "I am tired yesterday."
+          ],
+          "answer": "I was tired."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Simple Past",
+      "focus": "Il Simple Past indica azioni concluse in un tempo passato chiuso o concluso (yesterday, last week, in 2020).",
+      "deepDive": [
+        "Affermativa: verbo al passato (regolare o irregolare).",
+        "Regolari: +ed; irregolari da memorizzare (go -> went, see -> saw).",
+        "Negativa/interrogativa con did/didn't + base form (Did you go?).",
+        "Errore tipico: usare il passato anche dopo did (Did you went?)."
+      ],
+      "examples": [
+        "I watched a film last night.",
+        "She went to Milan last week.",
+        "Did you call him?",
+        "We didn't finish the task."
+      ],
+      "drills": [
+        {
+          "question": "Forma corretta:",
+          "options": [
+            "Did you went?",
+            "Did you go?",
+            "You did went?"
+          ],
+          "answer": "Did you go?"
+        },
+        {
+          "question": "Negativa corretta:",
+          "options": [
+            "I didn't saw it.",
+            "I didn't see it.",
+            "I no saw it."
+          ],
+          "answer": "I didn't see it."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Relative Pronouns",
+      "focus": "I pronomi relativi uniscono due frasi e aggiungono informazioni su persone o cose evitando ripetizioni.",
+      "deepDive": [
+        "Who per persone, which per cose, that spesso nelle relative defining.",
+        "Whose esprime possesso (the man whose bike...).",
+        "Nelle non-defining si usano virgole e non si usa that.",
+        "Nelle defining il relativo puo talvolta essere omesso se oggetto (the book I bought)."
+      ],
+      "examples": [
+        "The girl who lives next door is kind.",
+        "The book that you gave me is great.",
+        "The car which I bought is electric.",
+        "The man whose bike was stolen called the police."
+      ],
+      "drills": [
+        {
+          "question": "Scegli il relativo corretto: The woman ___ called is my aunt.",
+          "options": [
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": "who"
+        },
+        {
+          "question": "Possesso corretto:",
+          "options": [
+            "the man which car is red",
+            "the man whose car is red",
+            "the man who car is red"
+          ],
+          "answer": "the man whose car is red"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Future with Will/Shall",
+      "focus": "Will esprime decisioni spontanee, promesse e previsioni; shall oggi è piu limitato e compare soprattutto in offerte/proposte (specie con I/we).",
+      "deepDive": [
+        "Decisione sul momento: I'll answer the phone.",
+        "Promessa/offerta/richiesta: I'll help; Will you open the window?",
+        "Previsione neutra o opinione sul futuro: It will rain tomorrow.",
+        "Shall I...? / Shall we...? per offerte e proposte collaborative."
+      ],
+      "examples": [
+        "I'll help you.",
+        "The train will leave at 8:30.",
+        "Will you open the window, please?",
+        "Shall we start?"
+      ],
+      "drills": [
+        {
+          "question": "Decisione istantanea:",
+          "options": [
+            "I'm going to help you tomorrow.",
+            "I'll help you now.",
+            "I help you now."
+          ],
+          "answer": "I'll help you now."
+        },
+        {
+          "question": "Offerta corretta:",
+          "options": [
+            "Will I carry that for you?",
+            "Shall I carry that for you?",
+            "Do I carry that for you?"
+          ],
+          "answer": "Shall I carry that for you?"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Present Continuous for Future Arrangements",
+      "focus": "Il Present Continuous puo indicare futuro quando il programma è gia organizzato (appuntamento, prenotazione, piano concordato).",
+      "deepDive": [
+        "Serve un piano concreto, non una semplice idea vaga.",
+        "Di solito appare con riferimento temporale: tonight, tomorrow, next week.",
+        "Forma: to be + -ing (I'm meeting, we're leaving).",
+        "Differenza utile: programma fissato (present continuous) vs intenzione (going to)."
+      ],
+      "examples": [
+        "I'm meeting Anna tonight.",
+        "We are leaving tomorrow morning.",
+        "He isn't coming to the party.",
+        "Are you taking the exam in June?"
+      ],
+      "drills": [
+        {
+          "question": "Programma gia fissato:",
+          "options": [
+            "I meet Tom maybe.",
+            "I'm meeting Tom at 8.",
+            "I will meeting Tom."
+          ],
+          "answer": "I'm meeting Tom at 8."
+        },
+        {
+          "question": "Interrogativa corretta:",
+          "options": [
+            "Are you traveling next week?",
+            "Do you traveling next week?",
+            "You are traveling next week?"
+          ],
+          "answer": "Are you traveling next week?"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Be Going To + Infinitive",
+      "focus": "Be going to + base form indica intenzione gia presente oppure previsione fondata su evidenze visibili nel momento in cui parli.",
+      "deepDive": [
+        "Intenzione: decisione presa prima del momento in cui parli.",
+        "Previsione con prova concreta: Look at the clouds. It's going to rain.",
+        "Struttura: am/is/are + going to + verbo base.",
+        "Negativa e interrogativa seguono il verbo to be (Are you going to...?)."
+      ],
+      "examples": [
+        "She's going to buy a new phone.",
+        "We're not going to stay long.",
+        "Are they going to move?",
+        "It's going to be a great day."
+      ],
+      "drills": [
+        {
+          "question": "Previsione da evidenza:",
+          "options": [
+            "It will maybe rain.",
+            "It's going to rain.",
+            "It raining now."
+          ],
+          "answer": "It's going to rain."
+        },
+        {
+          "question": "Negativa corretta:",
+          "options": [
+            "I not going to leave.",
+            "I'm not going to leave.",
+            "I don't going to leave."
+          ],
+          "answer": "I'm not going to leave."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Can",
+      "focus": "Can esprime abilita, possibilita e permesso informale; è un verbo modale e richiede sempre il verbo successivo in forma base.",
+      "deepDive": [
+        "Struttura: can + base verb (can swim, can drive), senza to.",
+        "Negativa: cannot/can't; interrogativa con inversione (Can you...?).",
+        "Per abilita passata generale usa could.",
+        "Per richieste cortesi si usa spesso could al posto di can."
+      ],
+      "examples": [
+        "I can swim.",
+        "Can I open the window?",
+        "She can't come today.",
+        "When I was 6, I could ride a bike."
+      ],
+      "drills": [
+        {
+          "question": "Frase corretta:",
+          "options": [
+            "She can to drive.",
+            "She can drive.",
+            "She cans drive."
+          ],
+          "answer": "She can drive."
+        },
+        {
+          "question": "Permesso informale:",
+          "options": [
+            "Can I sit here?",
+            "Do I can sit here?",
+            "I can sit here?"
+          ],
+          "answer": "Can I sit here?"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Prepositions of Place",
+      "focus": "Le preposizioni di luogo descrivono relazioni spaziali: posizione in un'area, in un punto, su una superficie o sopra/sotto qualcosa.",
+      "deepDive": [
+        "In = dentro o in area delimitata (in the room, in Rome).",
+        "At = punto preciso (at the bus stop, at home).",
+        "On = su superficie con contatto (on the table).",
+        "Above/over = sopra; over puo implicare movimento o copertura."
+      ],
+      "examples": [
+        "I live in Rome.",
+        "She is at the bus stop.",
+        "The keys are on the table.",
+        "The cat is under the chair."
+      ],
+      "drills": [
+        {
+          "question": "Completa: The picture is ___ the wall.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "question": "Completa: We are ___ home now.",
+          "options": [
+            "at",
+            "on",
+            "under"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Prepositions of Time",
+      "focus": "Le preposizioni di tempo principali sono at, on, in: la scelta dipende dal livello di precisione temporale.",
+      "deepDive": [
+        "At per orari e punti temporali precisi (at 7, at noon, at night).",
+        "On per giorni e date (on Monday, on 3rd April).",
+        "In per mesi, anni, stagioni e periodi lunghi (in July, in 2026, in winter).",
+        "Espressioni fisse possono fare eccezione (at the weekend in British English)."
+      ],
+      "examples": [
+        "We meet on Tuesday.",
+        "The lesson starts at 9.",
+        "I was born in 1990.",
+        "They travel in summer."
+      ],
+      "drills": [
+        {
+          "question": "Completa: I wake up ___ 6:30.",
+          "options": [
+            "on",
+            "at",
+            "in"
+          ],
+          "answer": "at"
+        },
+        {
+          "question": "Completa: My birthday is ___ May.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Modal Verbs",
+      "focus": "I modal verbs esprimono l'atteggiamento del parlante: possibilita, obbligo, permesso, capacita, consiglio o previsione.",
+      "deepDive": [
+        "Sono ausiliari: formano domande e negative senza do/does/did.",
+        "Di norma sono seguiti da verbo base (can go, must study); eccezione tipica: ought to.",
+        "Non prendono -s alla terza persona (he can, non he cans).",
+        "Il valore cambia per contesto: must (obbligo), may (permesso/possibilita), should/ought to (consiglio)."
+      ],
+      "examples": [
+        "You must wear a helmet.",
+        "May I come in?",
+        "We ought to leave early.",
+        "You shouldn't smoke here."
+      ],
+      "drills": [
+        {
+          "question": "Forma corretta:",
+          "options": [
+            "You must to go.",
+            "You must go.",
+            "You must going."
+          ],
+          "answer": "You must go."
+        },
+        {
+          "question": "Eccezione con to:",
+          "options": [
+            "can to",
+            "must to",
+            "ought to"
+          ],
+          "answer": "ought to"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Question Tags",
+      "focus": "Le question tags sono mini-domande in coda usate per cercare conferma, coinvolgere l'interlocutore o verificare un'informazione.",
+      "deepDive": [
+        "Regola base: frase affermativa -> tag negativa; frase negativa -> tag affermativa.",
+        "La tag usa lo stesso ausiliare/tempo della frase principale (isn't she? didn't they?).",
+        "Se manca un ausiliare lessicale, usa do/does/did in base al tempo.",
+        "Intonazione discendente = quasi certezza; intonazione ascendente = vera domanda."
+      ],
+      "examples": [
+        "You are tired, aren't you?",
+        "She doesn't like coffee, does she?",
+        "They worked hard, didn't they?",
+        "He can swim, can't he?"
+      ],
+      "drills": [
+        {
+          "question": "Tag corretta: You like pizza, ___?",
+          "options": [
+            "don't you",
+            "do you",
+            "aren't you"
+          ],
+          "answer": "don't you"
+        },
+        {
+          "question": "Tag corretta: She isn't here, ___?",
+          "options": [
+            "isn't she",
+            "is she",
+            "does she"
+          ],
+          "answer": "is she"
+        }
+      ]
+    }
+  ]
+}

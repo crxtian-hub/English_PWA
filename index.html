@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e6f1ee">
+    <title>Matteo's Space</title>
+    <link rel="icon" href="./icons/web.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icons/app-icon.svg" sizes="180x180">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="cosmos-bg" aria-hidden="true"></canvas>
+    <button id="grid-toggle" class="grid-toggle-btn" type="button" aria-pressed="false">Grid 6: OFF</button>
+    <div id="layout-grid" class="layout-grid-overlay" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <main class="app">
+        <header class="hero">
+            <p class="eyebrow">Hi Matteo ♥️</p>
+            <div class="hero-practice" aria-label="Tempo pratica giornaliera">
+                <div id="daily-practice-ring" class="practice-ring" style="--progress:0deg;">
+                    <span id="daily-practice-time">0m</span>
+                </div>
+            </div>
+            <button class="top-myspace-btn" data-target="myspace-section">My Space</button>
+        </header>
+        
+        <p id="status-message" class="status app-status" aria-live="polite"></p>
+        
+        <section id="conversation-section" class="card activity hidden">
+            <div class="conversation-toolbar">
+                <div class="conversation-chapter-row">
+                    <select id="scenario">
+                        <option value="welcome">1. Accoglienza e assegnazione tavolo</option>
+                        <option value="order">2. Presa ordinazione completa</option>
+                        <option value="tourist">3. Consiglio piatti a cliente turista</option>
+                    </select>
+                </div>
+                <div class="button-row conversation-difficulty-row">
+                    <button id="conversation-difficulty-easy" type="button">Easy</button>
+                    <button id="conversation-difficulty-medium" type="button">Medium</button>
+                    <button id="conversation-difficulty-hard" type="button">Hard</button>
+                </div>
+            </div>
+            <p id="conversation-lesson-title" class="prompt"></p>
+            <p id="conversation-target" class="prompt"></p>
+            <p id="conversation-hint" class="feedback"></p>
+            <div class="button-row">
+                <button id="conversation-live-start" type="button">Avvia chat live</button>
+                <button id="conversation-live-talk" type="button">Parla ora</button>
+                <button id="conversation-live-stop" type="button">Chiudi chat live</button>
+            </div>
+            <div id="conversation-live-indicator" class="conversation-live-indicator" aria-live="polite">
+                <span class="conversation-live-indicator-dot" aria-hidden="true"></span>
+                <span class="conversation-live-indicator-wave" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="conversation-live-indicator-text">Microfono in attesa</span>
+            </div>
+            <div id="conversation-live-log" class="conversation-chat-log" aria-live="polite"></div>
+        </section>
+        
+        <section id="vocab-section" class="card activity hidden">
+            <div class="vocab-toolbar">
+                <div class="vocab-chapter-row">
+                    <select id="vocab-category-select">
+                        <option value="0">1. Ingredienti</option>
+                        <option value="1">2. Oggetti di ristorante</option>
+                        <option value="2">3. Modi di dire</option>
+                        <option value="3">4. Gentilezza</option>
+                        <option value="3">5. Menu Ristorante</option>
+                    </select>
+                </div>
+                <div class="button-row vocab-difficulty-row">
+                    <button id="vocab-difficulty-easy" type="button">Easy</button>
+                    <button id="vocab-difficulty-medium" type="button">Medium</button>
+                    <button id="vocab-difficulty-hard" type="button">Hard</button>
+                </div>
+            </div>
+            <p id="vocab-lesson-title" class="prompt"></p>
+            <p id="vocab-question" class="prompt"></p>
+            <div id="vocab-options" class="option-list"></div>
+            <div class="grammar-footer vocab-footer">
+                <div class="button-row">
+                    <button id="next-word">Nuovo set</button>
+                    <button id="reset-vocab-drills" type="button" disabled>Reset esercizi</button>
+                </div>
+                <p id="vocab-feedback" class="feedback" aria-live="polite"></p>
+            </div>
+        </section>
+        
+        <section id="grammar-section" class="card activity hidden">
+            <div class="grammar-toolbar">
+                <div class="grammar-chapter-row">
+                    <select id="grammar-chapter-select"></select>
+                </div>
+                <div class="button-row grammar-mode-row">
+                    <button id="grammar-mode-ordered" type="button">Graduale</button>
+                    <button id="grammar-mode-review" type="button">Ripasso</button>
+                </div>
+            </div>
+            <p id="grammar-path-note" class="feedback"></p>
+            <p id="grammar-lesson-title" class="prompt"></p>
+            <p id="grammar-lesson-rule"></p>
+            <h3>Punti chiave</h3>
+            <ul id="grammar-deep-list" class="grammar-list"></ul>
+            <h3>Esempi</h3>
+            <ul id="grammar-example-list" class="grammar-list"></ul>
+            <div id="grammar-options" class="option-list"></div>
+            <div class="grammar-footer">
+                <div class="button-row">
+                    <button id="next-grammar">Capitolo successivo</button>
+                    <button id="complete-grammar">Segna capitolo studiato</button>
+                    <button id="reset-grammar-drills" type="button" disabled>Reset esercizi</button>
+                </div>
+                <p id="grammar-feedback" class="feedback" aria-live="polite"></p>
+            </div>
+        </section>
+        
+        <section id="myspace-section" class="card activity hidden">
+            <h2>questo è il tuo spazio, monitora i progressi.</h2>
+            <!-- <p class="subtitle">Dashboard personale con progressi giornalieri.</p> -->
+            <div class="stats">
+                <article class="stat">
+                    <p>Punti totali</p>
+                    <strong id="myspace-points">0</strong>
+                </article>
+                <article class="stat">
+                    <p>Prossimo badge</p>
+                    <strong id="myspace-next-badge">A0</strong>
+                </article>
+                <article class="stat">
+                    <p>Accuratezza risposte</p>
+                    <strong id="myspace-accuracy">0%</strong>
+                </article>
+                <article class="stat">
+                    <p>Accuratezza vocabolario</p>
+                    <strong id="myspace-accuracy-vocab">0%</strong>
+                </article>
+                <article class="stat">
+                    <p>Accuratezza grammatica</p>
+                    <strong id="myspace-accuracy-grammar">0%</strong>
+                </article>
+                <article class="stat">
+                    <p>Giorni attivi (7g)</p>
+                    <strong id="myspace-active-days">0/7</strong>
+                </article>
+                <article class="stat">
+                    <p>Giorni consecutivi sull'app</p>
+                    <strong id="myspace-best-streak">0</strong>
+                </article>
+            </div>
+            <p id="myspace-note" class="feedback"></p>
+            <div class="myspace-kpis" aria-label="Metriche apprendimento">
+                <article class="myspace-kpi">
+                    <p>Tempo totale sull'app</p>
+                    <strong id="myspace-total-minutes"><span class="kpi-number">0</span><span class="kpi-unit">minutes</span></strong>
+                </article>
+                <article class="myspace-kpi">
+                    <p>Attività completate totali</p>
+                    <strong id="myspace-total-activities"><span class="kpi-number">0</span><span class="kpi-unit">activities</span></strong>
+                </article>
+                <article class="myspace-kpi">
+                    <p>Bacini da pagare</p>
+                    <strong id="myspace-kisses"><span class="kpi-number">0</span><span class="kpi-unit">kisses</span></strong>
+                </article>
+                <article class="myspace-kpi">
+                    <p>Badge attuale</p>
+                    <strong id="myspace-current-badge"><span class="kpi-badge-name">A0</span>
+                        <span class="kpi-unit">level</span></strong>
+                    </article>
+                </div>
+                <h3 id="myspace-theme-title">COLORI SFONDO</h3>
+                <div class="theme-controls">
+                    <label>A <input id="theme-color-a" type="color" value="#6a5dff"></label>
+                    <label>B <input id="theme-color-b" type="color" value="#00c2ff"></label>
+                    <label>C <input id="theme-color-c" type="color" value="#ff4f95"></label>
+                    <label>GLOW <input id="theme-color-blob" type="color" value="#9a6bff"></label>
+                </div>
+                <div class="myspace-control-row">
+                    <button id="theme-reset-btn" class="myspace-flat-btn" type="button">Reset colori <ion-icon name="refresh-outline" aria-hidden="true"></ion-icon></button>
+                    <button id="cosmos-motion-btn" class="myspace-toggle-btn" type="button" aria-pressed="true">
+                        <span class="toggle-label">Sfondo cosmico</span>
+                        <span class="toggle-switch" aria-hidden="true">
+                            <span class="toggle-knob"></span>
+                        </span>
+                    </button>
+                    <label class="myspace-volume-wrap" for="ambient-volume-range">
+                        <span>STUDIO COSMICO 40hz:</span>
+                        <input id="ambient-volume-range" type="range" min="0" max="2" step="0.01" value="1" aria-label="Volume audio cosmico">
+                    </label>
+                </div>
+                <!-- <p class="app-reset-warning">Attenzione: questa azione cancella tutte le statistiche salvate nell'app.</p> -->
+                <button id="reset-stats-btn" class="app-danger-reset" type="button">Reset completo statistiche app</button>
+            </section>
+        </main>
+        
+        <nav class="bottom-nav" aria-label="Azioni principali">
+            <div class="bottom-nav-main">
+                <span class="nav-active-glass" aria-hidden="true"></span>
+                <button data-target="conversation-section">Conversazione</button>
+                <button data-target="vocab-section">Vocabolario</button>
+                <button data-target="grammar-section">Grammatica</button>
+            </div>
+        </nav>
+        
+        <script type="module" src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"></script>
+        <script src="runtime-config.js"></script>
+        <script src="app.js"></script>
+    </body>
+    </html>
+    

@@ -1,0 +1,605 @@
+{
+    "label": "RESTAURANT MENU",
+    "drills": [
+        {
+            "question": "Come si traduce 'Raviolo ripieno di pesto'?",
+            "options": [
+                "Pesto ravioli",
+                "Pasta with pesto filling",
+                "Stuffed ravioli with pesto"
+            ],
+            "answer": "Stuffed ravioli with pesto",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Frutta fresca di stagione'?",
+            "options": [
+                "Fresh seasonal fruit",
+                "Seasonal fresh fruit",
+                "Fruit of the season"
+            ],
+            "answer": "Fresh seasonal fruit",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Menu di pesce' per due persone?",
+            "options": [
+                "Fish menu for two with seasonal vegetables",
+                "Seafood platter for two",
+                "Catch of the day for two"
+            ],
+            "answer": "Fish menu for two with seasonal vegetables",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Bicchiere'?",
+            "options": [
+                "Glass",
+                "Cup",
+                "Bowl"
+            ],
+            "answer": "Glass",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Panna cotta'?",
+            "options": [
+                "Panna cotta",
+                "Panna cream",
+                "Cooked cream"
+            ],
+            "answer": "Panna cotta",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Risotto iodato con carpaccio di dentice'?",
+            "options": [
+                "Sea salt risotto with snapper carpaccio",
+                "Lodized risotto with snapper carpaccio",
+                "Lodized rice with fish slices"
+            ],
+            "answer": "Lodized risotto with snapper carpaccio",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Tagliolini all'astice'?",
+            "options": [
+                "Lobster pasta",
+                "Spaghetti with lobster",
+                "Lobster tagliolini"
+            ],
+            "answer": "Lobster tagliolini",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Calamaro ripieno con salsa alla diavola'?",
+            "options": [
+                "Stuffed squid with devil sauce",
+                "Squid stuffed with spicy sauce",
+                "Stuffed squid with devil sauce"
+            ],
+            "answer": "Stuffed squid with devil sauce",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Polpo arrostito con crema di patate'?",
+            "options": [
+                "Grilled octopus with potato cream",
+                "Octopus with mashed potatoes",
+                "Roasted octopus with basil cream"
+            ],
+            "answer": "Grilled octopus with potato cream",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Cosa contiene 'Menu di pesce' per due persone?",
+            "options": [
+                "Fish menu for two with seasonal vegetables",
+                "Seafood platter for two",
+                "Catch of the day for two"
+            ],
+            "answer": "Fish menu for two with seasonal vegetables",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Qual è il piatto principale che contiene 'calamaro ripieno'?",
+            "options": [
+                "Stuffed squid",
+                "Fried calamari",
+                "Grilled calamari"
+            ],
+            "answer": "Stuffed squid",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Spaghetti alle vongole piccanti'?",
+            "options": [
+                "Spaghetti with spicy clams",
+                "Spaghetti with clams",
+                "Spaghetti with spicy garlic"
+            ],
+            "answer": "Spaghetti with spicy clams",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Risotto con frutti di mare'?",
+            "options": [
+                "Seafood risotto",
+                "Fruit risotto",
+                "Seafood pasta"
+            ],
+            "answer": "Seafood risotto",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Selezione di sorbetti'?",
+            "options": [
+                "Selection of sorbets",
+                "Sorbets selection",
+                "Sorbet varieties"
+            ],
+            "answer": "Selection of sorbets",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Grigliata mista di pesce'?",
+            "options": [
+                "Mixed grilled fish",
+                "Grilled fish mix",
+                "Fish grilling mix"
+            ],
+            "answer": "Mixed grilled fish",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Alici marinate'?",
+            "options": [
+                "Marinated anchovies",
+                "Pickled anchovies",
+                "Anchovies with sauce"
+            ],
+            "answer": "Marinated anchovies",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Olio d'oliva'?",
+            "options": [
+                "Olive oil",
+                "Olive juice",
+                "Olives oil"
+            ],
+            "answer": "Olive oil",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Vino bianco'?",
+            "options": [
+                "White wine",
+                "Red wine",
+                "Rose wine"
+            ],
+            "answer": "White wine",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Patate arrosto'?",
+            "options": [
+                "Roasted potatoes",
+                "Fried potatoes",
+                "Baked potatoes"
+            ],
+            "answer": "Roasted potatoes",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Pasta al pomodoro'?",
+            "options": [
+                "Pasta with tomato",
+                "Tomato pasta",
+                "Spaghetti with sauce"
+            ],
+            "answer": "Pasta with tomato",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Mazzancolle alla griglia'?",
+            "options": [
+                "Grilled shrimps",
+                "Grilled prawns",
+                "Grilled lobster"
+            ],
+            "answer": "Grilled shrimps",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Tartare di tonno'?",
+            "options": [
+                "Tuna tartare",
+                "Tuna salad",
+                "Raw tuna"
+            ],
+            "answer": "Tuna tartare",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Insalata di mare'?",
+            "options": [
+                "Seafood salad",
+                "Fish salad",
+                "Octopus salad"
+            ],
+            "answer": "Seafood salad",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Cosa contiene 'La Cantina' del menu?",
+            "options": [
+                "A selection of wines",
+                "A selection of beers",
+                "A selection of cocktails"
+            ],
+            "answer": "A selection of wines",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Pasta con frutti di mare'?",
+            "options": [
+                "Pasta with seafood",
+                "Pasta with fish",
+                "Pasta with clams"
+            ],
+            "answer": "Pasta with seafood",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Acqua microfiltrata leggermente frizzante'?",
+            "options": [
+                "Lightly sparkling microfiltered water",
+                "Sparkling filtered water",
+                "Slightly sparkling water"
+            ],
+            "answer": "Lightly sparkling microfiltered water",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Fusilloni tiepidi con pomodorini e mozzarella'?",
+            "options": [
+                "Warm fusilloni with tomatoes and mozzarella",
+                "Cold fusilloni with cheese",
+                "Hot fusilloni with mozzarella and tomato"
+            ],
+            "answer": "Warm fusilloni with tomatoes and mozzarella",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Crostoni di pane aromatizzato all'origano'?",
+            "options": [
+                "Oregano flavored bread croutons",
+                "Herb-flavored bread croutons",
+                "Bread croutons with oregano"
+            ],
+            "answer": "Oregano flavored bread croutons",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Caffè shakerato'?",
+            "options": [
+                "Iced coffee",
+                "Shaken coffee",
+                "Cold coffee"
+            ],
+            "answer": "Shaken coffee",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Vino rosso'?",
+            "options": [
+                "Red wine",
+                "Rosé wine",
+                "White wine"
+            ],
+            "answer": "Red wine",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Spaghetti con pomodoro'?",
+            "options": [
+                "Spaghetti with tomato",
+                "Spaghetti with sauce",
+                "Tomato spaghetti"
+            ],
+            "answer": "Spaghetti with tomato",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Acqua naturale'?",
+            "options": [
+                "Still water",
+                "Natural water",
+                "Flat water"
+            ],
+            "answer": "Still water",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Pasta al pesto'?",
+            "options": [
+                "Pasta with pesto",
+                "Pasta with sauce",
+                "Pasta and pesto"
+            ],
+            "answer": "Pasta with pesto",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Zuppa di pesce'?",
+            "options": [
+                "Fish soup",
+                "Seafood soup",
+                "Fish stew"
+            ],
+            "answer": "Fish soup",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Caffè espresso'?",
+            "options": [
+                "Espresso coffee",
+                "Black coffee",
+                "American coffee"
+            ],
+            "answer": "Espresso coffee",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Tartare di salmone'?",
+            "options": [
+                "Salmon tartare",
+                "Salmon salad",
+                "Tuna tartare"
+            ],
+            "answer": "Salmon tartare",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Lasagna alla bolognese'?",
+            "options": [
+                "Lasagna with meat sauce",
+                "Lasagna bolognese",
+                "Lasagna with tomato sauce"
+            ],
+            "answer": "Lasagna bolognese",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Frittura mista'?",
+            "options": [
+                "Mixed fried food",
+                "Mixed fried fish",
+                "Mixed fried seafood"
+            ],
+            "answer": "Mixed fried seafood",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Pasta alla carbonara'?",
+            "options": [
+                "Pasta with carbonara sauce",
+                "Pasta with bacon",
+                "Pasta with eggs and cheese"
+            ],
+            "answer": "Pasta with carbonara sauce",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Pizza margherita'?",
+            "options": [
+                "Margherita pizza",
+                "Tomato pizza",
+                "Cheese pizza"
+            ],
+            "answer": "Margherita pizza",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Vino dolce'?",
+            "options": [
+                "Sweet wine",
+                "Red wine",
+                "Dry wine"
+            ],
+            "answer": "Sweet wine",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Fagottini di pasta sfoglia'?",
+            "options": [
+                "Puff pastry parcels",
+                "Puff pastry bundles",
+                "Pastry dough parcels"
+            ],
+            "answer": "Puff pastry parcels",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Bistecca alla fiorentina'?",
+            "options": [
+                "Florentine steak",
+                "Grilled steak",
+                "Roast steak"
+            ],
+            "answer": "Florentine steak",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Gnocchi al pomodoro'?",
+            "options": [
+                "Gnocchi with tomato",
+                "Potato gnocchi",
+                "Gnocchi with sauce"
+            ],
+            "answer": "Gnocchi with tomato",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Risotto ai funghi porcini'?",
+            "options": [
+                "Porcini mushroom risotto",
+                "Mushroom risotto",
+                "Vegetable risotto"
+            ],
+            "answer": "Porcini mushroom risotto",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Vino rosato'?",
+            "options": [
+                "Rosé wine",
+                "Red wine",
+                "White wine"
+            ],
+            "answer": "Rosé wine",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Tagliatelle al ragù'?",
+            "options": [
+                "Tagliatelle with meat sauce",
+                "Pasta with bolognese",
+                "Tagliatelle with tomato"
+            ],
+            "answer": "Tagliatelle with meat sauce",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Frittelle'?",
+            "options": [
+                "Fritters",
+                "Fried dough",
+                "Deep fried snack"
+            ],
+            "answer": "Fritters",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Carpaccio di manzo'?",
+            "options": [
+                "Beef carpaccio",
+                "Raw beef slices",
+                "Beef salad"
+            ],
+            "answer": "Beef carpaccio",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Insalata verde'?",
+            "options": [
+                "Green salad",
+                "Mixed salad",
+                "Vegetable salad"
+            ],
+            "answer": "Green salad",
+            "difficulty": "easy"
+        },
+        {
+            "question": "Come si traduce 'Minestrone di verdure'?",
+            "options": [
+                "Vegetable soup",
+                "Vegetable stew",
+                "Vegetable broth"
+            ],
+            "answer": "Vegetable soup",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Pollo alla griglia'?",
+            "options": [
+                "Grilled chicken",
+                "Fried chicken",
+                "Grilled turkey"
+            ],
+            "answer": "Grilled chicken",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Vitello tonnato'?",
+            "options": [
+                "Veal with tuna sauce",
+                "Veal with vegetables",
+                "Tuna veal"
+            ],
+            "answer": "Veal with tuna sauce",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Pasta con crema di funghi'?",
+            "options": [
+                "Pasta with mushroom cream",
+                "Pasta with mushrooms",
+                "Pasta with cream"
+            ],
+            "answer": "Pasta with mushroom cream",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Gelato alla fragola'?",
+            "options": [
+                "Strawberry ice cream",
+                "Vanilla ice cream",
+                "Chocolate ice cream"
+            ],
+            "answer": "Strawberry ice cream",
+            "difficulty": "medium"
+        },
+        {
+            "question": "Come si traduce 'Polenta con salsiccia'?",
+            "options": [
+                "Polenta with sausage",
+                "Cornmeal with sausage",
+                "Polenta with meat"
+            ],
+            "answer": "Polenta with sausage",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Pasta alla siciliana'?",
+            "options": [
+                "Pasta Sicilian style",
+                "Pasta with anchovies",
+                "Pasta with tomatoes and olives"
+            ],
+            "answer": "Pasta Sicilian style",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Risotto con zafferano'?",
+            "options": [
+                "Saffron risotto",
+                "Rice with saffron",
+                "Risotto with turmeric"
+            ],
+            "answer": "Saffron risotto",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Insalata caprese'?",
+            "options": [
+                "Caprese salad",
+                "Mozzarella salad",
+                "Tomato and cheese salad"
+            ],
+            "answer": "Caprese salad",
+            "difficulty": "hard"
+        },
+        {
+            "question": "Come si traduce 'Torta al limone'?",
+            "options": [
+                "Lemon cake",
+                "Lemon pie",
+                "Lemon tart"
+            ],
+            "answer": "Lemon cake",
+            "difficulty": "hard"
+        }
+    ]
+}

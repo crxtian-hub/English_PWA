@@ -1,0 +1,2311 @@
+{
+  "course": "Beginner Manual",
+  "totalChapters": 24,
+  "totalDrills": 240,
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Subject Personal Pronouns",
+      "drills": [
+        {
+          "question": "Completa: ___ am tired.",
+          "options": [
+            "I",
+            "He",
+            "They"
+          ],
+          "answer": "I"
+        },
+        {
+          "question": "Completa: ___ works in a restaurant.",
+          "options": [
+            "He",
+            "We",
+            "They"
+          ],
+          "answer": "He"
+        },
+        {
+          "question": "Completa: ___ are his friends.",
+          "options": [
+            "She",
+            "We",
+            "It"
+          ],
+          "answer": "We"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Works in Rome.",
+            "He works in Rome.",
+            "He work in Rome."
+          ],
+          "answer": "He works in Rome."
+        },
+        {
+          "question": "Completa: Anna is my sister. ___ is 20.",
+          "options": [
+            "He",
+            "She",
+            "It"
+          ],
+          "answer": "She"
+        },
+        {
+          "question": "Completa: The dog is small. ___ is brown.",
+          "options": [
+            "He",
+            "It",
+            "We"
+          ],
+          "answer": "It"
+        },
+        {
+          "question": "Quale pronome completa la frase? Marco and I are students. ___ study English.",
+          "options": [
+            "We",
+            "They",
+            "You"
+          ],
+          "answer": "We"
+        },
+        {
+          "question": "Completa: John and Lisa are at home. ___ are tired.",
+          "options": [
+            "He",
+            "She",
+            "They"
+          ],
+          "answer": "They"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "She am happy.",
+            "She is happy.",
+            "Her is happy."
+          ],
+          "answer": "She is happy."
+        },
+        {
+          "question": "Completa: You and Tom are late. ___ are late.",
+          "options": [
+            "You",
+            "They",
+            "We"
+          ],
+          "answer": "You"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Possessive Adjectives and Pronouns",
+      "drills": [
+        {
+          "question": "Completa: This is ___ book.",
+          "options": [
+            "my",
+            "mine",
+            "me"
+          ],
+          "answer": "my"
+        },
+        {
+          "question": "Completa: This book is ___.",
+          "options": [
+            "my",
+            "mine",
+            "our"
+          ],
+          "answer": "mine"
+        },
+        {
+          "question": "Completa: Susan has a dog. ___ dog is small.",
+          "options": [
+            "Her",
+            "Hers",
+            "His"
+          ],
+          "answer": "Her"
+        },
+        {
+          "question": "Completa: These keys are ___.",
+          "options": [
+            "their",
+            "theirs",
+            "they"
+          ],
+          "answer": "theirs"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "It is her bag.",
+            "It is hers bag.",
+            "It is she bag."
+          ],
+          "answer": "It is her bag."
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The house is our.",
+            "The house is ours.",
+            "The house is we."
+          ],
+          "answer": "The house is ours."
+        },
+        {
+          "question": "Completa: We wash ___ hands before dinner.",
+          "options": [
+            "our",
+            "ours",
+            "us"
+          ],
+          "answer": "our"
+        },
+        {
+          "question": "Completa: Mark and his father = The father and ___ son Mark.",
+          "options": [
+            "her",
+            "his",
+            "their"
+          ],
+          "answer": "his"
+        },
+        {
+          "question": "Completa: I have a friend. He is a friend of ___.",
+          "options": [
+            "my",
+            "mine",
+            "me"
+          ],
+          "answer": "mine"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "This pen is yours.",
+            "This pen is your.",
+            "This yours pen is."
+          ],
+          "answer": "This pen is yours."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Articles (Definite and Indefinite)",
+      "drills": [
+        {
+          "question": "Completa: I have ___ book.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": "a"
+        },
+        {
+          "question": "Completa: She is ___ honest person.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": "an"
+        },
+        {
+          "question": "Completa: ___ sun is hot.",
+          "options": [
+            "A",
+            "An",
+            "The"
+          ],
+          "answer": "The"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I live in the Italy.",
+            "I live in Italy.",
+            "I live in an Italy."
+          ],
+          "answer": "I live in Italy."
+        },
+        {
+          "question": "Completa: He is ___ university student.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": "a"
+        },
+        {
+          "question": "Completa: ___ Thames is in England.",
+          "options": [
+            "A",
+            "An",
+            "The"
+          ],
+          "answer": "The"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Dogs bark.",
+            "The dogs barking.",
+            "A dogs bark."
+          ],
+          "answer": "Dogs bark."
+        },
+        {
+          "question": "Completa: We watch ___ television after dinner.",
+          "options": [
+            "a",
+            "the",
+            "/"
+          ],
+          "answer": "/"
+        },
+        {
+          "question": "Completa: I eat ___ orange every morning.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answer": "an"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "My book is on the table.",
+            "The my book is on the table.",
+            "A my book is on the table."
+          ],
+          "answer": "My book is on the table."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Interrogative Pronouns",
+      "drills": [
+        {
+          "question": "Completa: ___ is that boy?",
+          "options": [
+            "Who",
+            "What",
+            "Where"
+          ],
+          "answer": "Who"
+        },
+        {
+          "question": "Completa: ___ book is this?",
+          "options": [
+            "Whose",
+            "Which",
+            "How"
+          ],
+          "answer": "Whose"
+        },
+        {
+          "question": "Completa: ___ are you doing?",
+          "options": [
+            "What",
+            "When",
+            "Why"
+          ],
+          "answer": "What"
+        },
+        {
+          "question": "Completa: ___ car do you prefer, the red one or the blue one?",
+          "options": [
+            "What",
+            "Which",
+            "Who"
+          ],
+          "answer": "Which"
+        },
+        {
+          "question": "Completa: ___ are you?",
+          "options": [
+            "How",
+            "Where",
+            "Whose"
+          ],
+          "answer": "How"
+        },
+        {
+          "question": "Completa: ___ is George?",
+          "options": [
+            "When",
+            "Where",
+            "Why"
+          ],
+          "answer": "Where"
+        },
+        {
+          "question": "Completa: ___ did you meet him?",
+          "options": [
+            "Who",
+            "When",
+            "How long"
+          ],
+          "answer": "When"
+        },
+        {
+          "question": "Completa: ___ have you lived here?",
+          "options": [
+            "How long",
+            "How",
+            "Which"
+          ],
+          "answer": "How long"
+        },
+        {
+          "question": "Completa: ___ don't you call her?",
+          "options": [
+            "Why",
+            "Where",
+            "Whose"
+          ],
+          "answer": "Why"
+        },
+        {
+          "question": "Quale domanda è corretta per chiedere una descrizione?",
+          "options": [
+            "What is your house like?",
+            "Where is your house like?",
+            "Whose is your house like?"
+          ],
+          "answer": "What is your house like?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Plural of Nouns",
+      "drills": [
+        {
+          "question": "Qual è il plurale di book?",
+          "options": [
+            "bookes",
+            "books",
+            "books'"
+          ],
+          "answer": "books"
+        },
+        {
+          "question": "Qual è il plurale di bus?",
+          "options": [
+            "buses",
+            "bus",
+            "busies"
+          ],
+          "answer": "buses"
+        },
+        {
+          "question": "Qual è il plurale di baby?",
+          "options": [
+            "babys",
+            "babies",
+            "babyes"
+          ],
+          "answer": "babies"
+        },
+        {
+          "question": "Qual è il plurale di knife?",
+          "options": [
+            "knifes",
+            "knives",
+            "knifees"
+          ],
+          "answer": "knives"
+        },
+        {
+          "question": "Qual è il plurale di person?",
+          "options": [
+            "persons",
+            "people",
+            "peoples"
+          ],
+          "answer": "people"
+        },
+        {
+          "question": "Qual è il plurale di child?",
+          "options": [
+            "childs",
+            "children",
+            "childes"
+          ],
+          "answer": "children"
+        },
+        {
+          "question": "Qual è il plurale di foot?",
+          "options": [
+            "foots",
+            "feet",
+            "footes"
+          ],
+          "answer": "feet"
+        },
+        {
+          "question": "Qual è il plurale di potato?",
+          "options": [
+            "potatos",
+            "potatoes",
+            "potatoies"
+          ],
+          "answer": "potatoes"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Two womans",
+            "Two women",
+            "Two womes"
+          ],
+          "answer": "Two women"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Three sheep",
+            "Three sheeps",
+            "Three sheepses"
+          ],
+          "answer": "Three sheep"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Demonstratives",
+      "drills": [
+        {
+          "question": "Completa: ___ is my friend Mike. (vicino)",
+          "options": [
+            "This",
+            "That",
+            "Those"
+          ],
+          "answer": "This"
+        },
+        {
+          "question": "Completa: Look at ___ picture. (lontano)",
+          "options": [
+            "this",
+            "that",
+            "these"
+          ],
+          "answer": "that"
+        },
+        {
+          "question": "Completa: ___ books are mine. (vicini, plurale)",
+          "options": [
+            "This",
+            "Those",
+            "These"
+          ],
+          "answer": "These"
+        },
+        {
+          "question": "Completa: ___ shoes are John's. (lontani, plurale)",
+          "options": [
+            "Those",
+            "These",
+            "This"
+          ],
+          "answer": "Those"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "This are my keys.",
+            "These are my keys.",
+            "These is my keys."
+          ],
+          "answer": "These are my keys."
+        },
+        {
+          "question": "Completa: This is my house, ___ one is Mary's.",
+          "options": [
+            "this",
+            "that",
+            "these"
+          ],
+          "answer": "that"
+        },
+        {
+          "question": "Completa al telefono: Hello, ___ is Anna.",
+          "options": [
+            "this",
+            "that",
+            "these"
+          ],
+          "answer": "this"
+        },
+        {
+          "question": "Completa al telefono: Hello, is ___ Susan?",
+          "options": [
+            "this",
+            "that",
+            "these"
+          ],
+          "answer": "that"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "That is easy.",
+            "Those is easy.",
+            "These is easy."
+          ],
+          "answer": "That is easy."
+        },
+        {
+          "question": "Completa: ___ is wrong!",
+          "options": [
+            "This",
+            "Those",
+            "These"
+          ],
+          "answer": "This"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "To Be - Simple Present",
+      "drills": [
+        {
+          "question": "Completa: I ___ happy.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "question": "Completa: She ___ at school.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "question": "Completa: They ___ tired.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "question": "Forma negativa: He is tall.",
+          "options": [
+            "He not is tall.",
+            "He isn't tall.",
+            "He doesn't tall."
+          ],
+          "answer": "He isn't tall."
+        },
+        {
+          "question": "Forma interrogativa: You are ready.",
+          "options": [
+            "Are you ready?",
+            "Do you ready?",
+            "You are ready?"
+          ],
+          "answer": "Are you ready?"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I'm not late.",
+            "I don't late.",
+            "I not am late."
+          ],
+          "answer": "I'm not late."
+        },
+        {
+          "question": "Completa: We ___ in Italy.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Is she a teacher?",
+            "Does she a teacher?",
+            "She is a teacher?"
+          ],
+          "answer": "Is she a teacher?"
+        },
+        {
+          "question": "Completa: It ___ cold today.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "They aren't at home.",
+            "They doesn't at home.",
+            "They not are at home."
+          ],
+          "answer": "They aren't at home."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "There Is / There Are",
+      "drills": [
+        {
+          "question": "Completa: ___ a book on the desk.",
+          "options": [
+            "There is",
+            "There are",
+            "It is"
+          ],
+          "answer": "There is"
+        },
+        {
+          "question": "Completa: ___ some books on the desk.",
+          "options": [
+            "There is",
+            "There are",
+            "It are"
+          ],
+          "answer": "There are"
+        },
+        {
+          "question": "Forma negativa: There is a pen here.",
+          "options": [
+            "There isn't a pen here.",
+            "There not is a pen here.",
+            "It isn't a pen here."
+          ],
+          "answer": "There isn't a pen here."
+        },
+        {
+          "question": "Forma interrogativa: There are two chairs.",
+          "options": [
+            "Are there two chairs?",
+            "Do there have two chairs?",
+            "There are two chairs?"
+          ],
+          "answer": "Are there two chairs?"
+        },
+        {
+          "question": "Risposta breve corretta a 'Is there a bank near here?'",
+          "options": [
+            "Yes, there is.",
+            "Yes, it is.",
+            "Yes, there are."
+          ],
+          "answer": "Yes, there is."
+        },
+        {
+          "question": "Risposta breve corretta a 'Are there any students in the class?'",
+          "options": [
+            "No, there isn't.",
+            "No, there aren't.",
+            "No, it aren't."
+          ],
+          "answer": "No, there aren't."
+        },
+        {
+          "question": "Completa: ___ anybody at home?",
+          "options": [
+            "Is there",
+            "Are there",
+            "Does there"
+          ],
+          "answer": "Is there"
+        },
+        {
+          "question": "Completa: There ___ any milk.",
+          "options": [
+            "isn't",
+            "aren't",
+            "don't"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "question": "Completa: There ___ a lot of people at the party tomorrow.",
+          "options": [
+            "will be",
+            "will is",
+            "will are"
+          ],
+          "answer": "will be"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "There are a cat in the garden.",
+            "There is a cat in the garden.",
+            "There is cats in the garden."
+          ],
+          "answer": "There is a cat in the garden."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Premise on the Use of English Tenses",
+      "drills": [
+        {
+          "question": "Scegli la frase giusta per 'Che cosa fai?' (in questo momento)",
+          "options": [
+            "What do you do?",
+            "What are you doing?",
+            "What did you do?"
+          ],
+          "answer": "What are you doing?"
+        },
+        {
+          "question": "Scegli la frase giusta per 'Che lavoro fai?'",
+          "options": [
+            "What are you doing?",
+            "What do you do?",
+            "What did you do?"
+          ],
+          "answer": "What do you do?"
+        },
+        {
+          "question": "Scegli la frase giusta per 'Ho letto quel libro.'",
+          "options": [
+            "I read that book last summer.",
+            "I've read that book.",
+            "I am reading that book."
+          ],
+          "answer": "I've read that book."
+        },
+        {
+          "question": "Scegli la frase giusta per 'Ho letto quel libro l'estate scorsa.'",
+          "options": [
+            "I've read that book.",
+            "I read that book last summer.",
+            "I have read that book now."
+          ],
+          "answer": "I read that book last summer."
+        },
+        {
+          "question": "Quale idea è corretta?",
+          "options": [
+            "Si traduce sempre parola per parola dall'italiano.",
+            "Bisogna scegliere il tempo inglese in base al significato.",
+            "Il tempo inglese coincide sempre con quello italiano."
+          ],
+          "answer": "Bisogna scegliere il tempo inglese in base al significato."
+        },
+        {
+          "question": "Per parlare di un'azione in corso adesso, quale forma scegli?",
+          "options": [
+            "Present Continuous",
+            "Simple Present",
+            "Simple Past"
+          ],
+          "answer": "Present Continuous"
+        },
+        {
+          "question": "Per parlare di lavoro abituale, quale forma scegli?",
+          "options": [
+            "Simple Present",
+            "Present Continuous",
+            "Simple Past"
+          ],
+          "answer": "Simple Present"
+        },
+        {
+          "question": "Quale frase corrisponde meglio a un fatto concluso nel passato con tempo espresso?",
+          "options": [
+            "I read that book last week.",
+            "I've read that book.",
+            "I am reading that book."
+          ],
+          "answer": "I read that book last week."
+        },
+        {
+          "question": "Quale frase corrisponde meglio a un'esperienza senza tempo passato espresso?",
+          "options": [
+            "I went there in 2020.",
+            "I've been there.",
+            "I am going there."
+          ],
+          "answer": "I've been there."
+        },
+        {
+          "question": "Qual è l'obiettivo del capitolo?",
+          "options": [
+            "Memorizzare solo traduzioni letterali.",
+            "Capire il contesto prima di scegliere il tempo verbale.",
+            "Usare sempre il present simple."
+          ],
+          "answer": "Capire il contesto prima di scegliere il tempo verbale."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Simple Present",
+      "drills": [
+        {
+          "question": "Completa: I ___ in Italy.",
+          "options": [
+            "live",
+            "lives",
+            "am living"
+          ],
+          "answer": "live"
+        },
+        {
+          "question": "Completa: She ___ in a bank.",
+          "options": [
+            "work",
+            "works",
+            "working"
+          ],
+          "answer": "works"
+        },
+        {
+          "question": "Completa: They ___ English.",
+          "options": [
+            "speak",
+            "speaks",
+            "are speaking"
+          ],
+          "answer": "speak"
+        },
+        {
+          "question": "Quale frase esprime un'abitudine?",
+          "options": [
+            "I am eating now.",
+            "I eat breakfast at 7.",
+            "I ate breakfast at 7."
+          ],
+          "answer": "I eat breakfast at 7."
+        },
+        {
+          "question": "Completa con l'avverbio nella posizione corretta: Mark ___ works at home.",
+          "options": [
+            "often",
+            "is often",
+            "does often"
+          ],
+          "answer": "often"
+        },
+        {
+          "question": "Forma negativa: He works on Sundays.",
+          "options": [
+            "He doesn't work on Sundays.",
+            "He not works on Sundays.",
+            "He isn't work on Sundays."
+          ],
+          "answer": "He doesn't work on Sundays."
+        },
+        {
+          "question": "Forma interrogativa: You play tennis.",
+          "options": [
+            "Do you play tennis?",
+            "Are you play tennis?",
+            "Does you play tennis?"
+          ],
+          "answer": "Do you play tennis?"
+        },
+        {
+          "question": "Completa: She ___ TV every evening.",
+          "options": [
+            "watch",
+            "watches",
+            "watching"
+          ],
+          "answer": "watches"
+        },
+        {
+          "question": "Completa: He ___ to school by bus.",
+          "options": [
+            "go",
+            "goes",
+            "going"
+          ],
+          "answer": "goes"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "He study English.",
+            "He studies English.",
+            "He studying English."
+          ],
+          "answer": "He studies English."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "To Like",
+      "drills": [
+        {
+          "question": "Completa: Susan ___ chocolate cakes.",
+          "options": [
+            "like",
+            "likes",
+            "is like"
+          ],
+          "answer": "likes"
+        },
+        {
+          "question": "Completa: I like ___. (azione in generale)",
+          "options": [
+            "dance",
+            "dancing",
+            "to danced"
+          ],
+          "answer": "dancing"
+        },
+        {
+          "question": "Completa: I like ___ a detective story before bed.",
+          "options": [
+            "read",
+            "to read",
+            "reading to"
+          ],
+          "answer": "to read"
+        },
+        {
+          "question": "Quale frase significa 'Vorrei aiutarti'?",
+          "options": [
+            "I like help you.",
+            "I would like to help you.",
+            "I would like helping you."
+          ],
+          "answer": "I would like to help you."
+        },
+        {
+          "question": "Completa: I don't mind ___ at night.",
+          "options": [
+            "work",
+            "working",
+            "to working"
+          ],
+          "answer": "working"
+        },
+        {
+          "question": "Quale verbo è più positivo?",
+          "options": [
+            "hate",
+            "dislike",
+            "love"
+          ],
+          "answer": "love"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I enjoy to dance.",
+            "I enjoy dancing.",
+            "I enjoy dance."
+          ],
+          "answer": "I enjoy dancing."
+        },
+        {
+          "question": "Completa: I can't stand ___ in long lines.",
+          "options": [
+            "wait",
+            "waiting",
+            "to waited"
+          ],
+          "answer": "waiting"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "He likes pizza.",
+            "He like pizza.",
+            "He liking pizza."
+          ],
+          "answer": "He likes pizza."
+        },
+        {
+          "question": "Quale frase esprime un'abitudine scelta come opportuna?",
+          "options": [
+            "I like going to the dentist.",
+            "I like to go to the dentist twice a year.",
+            "I like dentist."
+          ],
+          "answer": "I like to go to the dentist twice a year."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "To Do / To Make",
+      "drills": [
+        {
+          "question": "Completa: She is ___ a cake.",
+          "options": [
+            "doing",
+            "making",
+            "do"
+          ],
+          "answer": "making"
+        },
+        {
+          "question": "Completa: I must ___ my homework.",
+          "options": [
+            "make",
+            "do",
+            "doing"
+          ],
+          "answer": "do"
+        },
+        {
+          "question": "Completa: Can you ___ the washing up?",
+          "options": [
+            "make",
+            "do",
+            "doing"
+          ],
+          "answer": "do"
+        },
+        {
+          "question": "Completa: He made a ___ yesterday.",
+          "options": [
+            "homework",
+            "mistake",
+            "shopping"
+          ],
+          "answer": "mistake"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Make your homework.",
+            "Do your homework.",
+            "Make the homeworks."
+          ],
+          "answer": "Do your homework."
+        },
+        {
+          "question": "Completa: Let's ___ a phone call.",
+          "options": [
+            "do",
+            "make",
+            "making"
+          ],
+          "answer": "make"
+        },
+        {
+          "question": "Completa: I need to ___ the shopping.",
+          "options": [
+            "make",
+            "do",
+            "doing"
+          ],
+          "answer": "do"
+        },
+        {
+          "question": "Completa: She wants to ___ breakfast.",
+          "options": [
+            "do",
+            "make",
+            "did"
+          ],
+          "answer": "make"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "You should do your best.",
+            "You should make your best.",
+            "You should best do."
+          ],
+          "answer": "You should do your best."
+        },
+        {
+          "question": "Completa: Wine is made ___ grapes.",
+          "options": [
+            "of",
+            "from",
+            "with"
+          ],
+          "answer": "from"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "To Tell / To Say",
+      "drills": [
+        {
+          "question": "Completa: He ___ me the truth.",
+          "options": [
+            "said",
+            "told",
+            "spoke"
+          ],
+          "answer": "told"
+        },
+        {
+          "question": "Completa: He ___ that he was tired.",
+          "options": [
+            "told",
+            "said",
+            "tell"
+          ],
+          "answer": "said"
+        },
+        {
+          "question": "Completa: Can you ___ me your name?",
+          "options": [
+            "say",
+            "tell",
+            "said"
+          ],
+          "answer": "tell"
+        },
+        {
+          "question": "Completa: She didn't ___ goodbye.",
+          "options": [
+            "tell",
+            "say",
+            "told"
+          ],
+          "answer": "say"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "He said me hello.",
+            "He told me hello.",
+            "He said hello."
+          ],
+          "answer": "He said hello."
+        },
+        {
+          "question": "Completa: Please ___ the truth.",
+          "options": [
+            "say",
+            "tell",
+            "told"
+          ],
+          "answer": "tell"
+        },
+        {
+          "question": "Completa: What did you ___ to him?",
+          "options": [
+            "tell",
+            "say",
+            "told"
+          ],
+          "answer": "say"
+        },
+        {
+          "question": "Completa: She ___ a joke.",
+          "options": [
+            "said",
+            "told",
+            "spoke"
+          ],
+          "answer": "told"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Tell me what happened.",
+            "Say me what happened.",
+            "Tell what happened me."
+          ],
+          "answer": "Tell me what happened."
+        },
+        {
+          "question": "Completa: I was ___ to wait.",
+          "options": [
+            "said",
+            "told",
+            "spoken"
+          ],
+          "answer": "told"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "To Be - Simple Past",
+      "drills": [
+        {
+          "question": "Completa: I ___ tired yesterday.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "answer": "was"
+        },
+        {
+          "question": "Completa: They ___ at home last night.",
+          "options": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": "were"
+        },
+        {
+          "question": "Completa: She ___ very shy at ten.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": "was"
+        },
+        {
+          "question": "Forma negativa: We were late.",
+          "options": [
+            "We weren't late.",
+            "We didn't late.",
+            "We not were late."
+          ],
+          "answer": "We weren't late."
+        },
+        {
+          "question": "Forma interrogativa: He was happy.",
+          "options": [
+            "Was he happy?",
+            "Did he happy?",
+            "He was happy?"
+          ],
+          "answer": "Was he happy?"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "You was tired.",
+            "You were tired.",
+            "You did tired."
+          ],
+          "answer": "You were tired."
+        },
+        {
+          "question": "Completa: It ___ cold yesterday.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": "was"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Were they at school?",
+            "Did they at school?",
+            "They were at school?"
+          ],
+          "answer": "Were they at school?"
+        },
+        {
+          "question": "Completa: I ___ not at home.",
+          "options": [
+            "was",
+            "were",
+            "did"
+          ],
+          "answer": "was"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "She wasn't angry.",
+            "She didn't angry.",
+            "She not was angry."
+          ],
+          "answer": "She wasn't angry."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Simple Past",
+      "drills": [
+        {
+          "question": "Completa: I ___ to work yesterday.",
+          "options": [
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": "went"
+        },
+        {
+          "question": "Completa: She ___ TV last night.",
+          "options": [
+            "watched",
+            "watch",
+            "watches"
+          ],
+          "answer": "watched"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I saw that film last week.",
+            "I've seen that film last week.",
+            "I see that film last week."
+          ],
+          "answer": "I saw that film last week."
+        },
+        {
+          "question": "Forma negativa: He worked yesterday.",
+          "options": [
+            "He didn't work yesterday.",
+            "He not worked yesterday.",
+            "He wasn't work yesterday."
+          ],
+          "answer": "He didn't work yesterday."
+        },
+        {
+          "question": "Forma interrogativa: You played tennis.",
+          "options": [
+            "Did you play tennis?",
+            "Played you tennis?",
+            "Do you played tennis?"
+          ],
+          "answer": "Did you play tennis?"
+        },
+        {
+          "question": "Completa: We ___ dinner at 8.",
+          "options": [
+            "ate",
+            "eat",
+            "eaten"
+          ],
+          "answer": "ate"
+        },
+        {
+          "question": "Completa: They ___ home late.",
+          "options": [
+            "arrived",
+            "arrive",
+            "are arriving"
+          ],
+          "answer": "arrived"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "She didn't went.",
+            "She didn't go.",
+            "She not go."
+          ],
+          "answer": "She didn't go."
+        },
+        {
+          "question": "Completa: He ___ a book yesterday morning.",
+          "options": [
+            "read",
+            "reads",
+            "is reading"
+          ],
+          "answer": "read"
+        },
+        {
+          "question": "Quale frase esprime bene il Simple Past?",
+          "options": [
+            "I visited Rome in 2022.",
+            "I have visited Rome in 2022.",
+            "I am visiting Rome in 2022."
+          ],
+          "answer": "I visited Rome in 2022."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Relative Pronouns",
+      "drills": [
+        {
+          "question": "Completa: The boy ___ is playing is my brother.",
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "answer": "who"
+        },
+        {
+          "question": "Completa: The book ___ is on the table is mine.",
+          "options": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "answer": "which"
+        },
+        {
+          "question": "Completa: The man ___ you saw yesterday is my boss.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": "who"
+        },
+        {
+          "question": "Completa: The house ___ roof is red is beautiful.",
+          "options": [
+            "who",
+            "whose",
+            "which"
+          ],
+          "answer": "whose"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The girl which is singing is Anna.",
+            "The girl who is singing is Anna.",
+            "The girl whose is singing is Anna."
+          ],
+          "answer": "The girl who is singing is Anna."
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The book that I bought is new.",
+            "The book who I bought is new.",
+            "The book whose I bought is new."
+          ],
+          "answer": "The book that I bought is new."
+        },
+        {
+          "question": "Completa: Mr Brown, ___ you met yesterday, is my boss.",
+          "options": [
+            "who",
+            "that",
+            "where"
+          ],
+          "answer": "who"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The child with whom Mark is playing is my brother.",
+            "The child with which Mark is playing is my brother.",
+            "The child with whose Mark is playing is my brother."
+          ],
+          "answer": "The child with whom Mark is playing is my brother."
+        },
+        {
+          "question": "Completa: This is the sweater ___ I paid £30 for.",
+          "options": [
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": "which"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Mary, whose husband works with Tom, is my friend.",
+            "Mary, that husband works with Tom, is my friend.",
+            "Mary, who husband works with Tom, is my friend."
+          ],
+          "answer": "Mary, whose husband works with Tom, is my friend."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Future with Will / Shall",
+      "drills": [
+        {
+          "question": "Completa: I ___ answer the phone! (decisione del momento)",
+          "options": [
+            "will",
+            "am going to",
+            "am"
+          ],
+          "answer": "will"
+        },
+        {
+          "question": "Completa: The train ___ leave at 8.30.",
+          "options": [
+            "will",
+            "does",
+            "did"
+          ],
+          "answer": "will"
+        },
+        {
+          "question": "Completa: I think she ___ come tomorrow.",
+          "options": [
+            "will",
+            "is",
+            "did"
+          ],
+          "answer": "will"
+        },
+        {
+          "question": "Forma negativa: He will come.",
+          "options": [
+            "He won't come.",
+            "He doesn't will come.",
+            "He not will come."
+          ],
+          "answer": "He won't come."
+        },
+        {
+          "question": "Forma interrogativa: They will help.",
+          "options": [
+            "Will they help?",
+            "Do they will help?",
+            "They will help?"
+          ],
+          "answer": "Will they help?"
+        },
+        {
+          "question": "Quale frase esprime un'offerta?",
+          "options": [
+            "Shall I help you?",
+            "Do I help you?",
+            "Am I help you?"
+          ],
+          "answer": "Shall I help you?"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "Perhaps I will leave tomorrow.",
+            "Perhaps I leaving tomorrow.",
+            "Perhaps I leave tomorrow always."
+          ],
+          "answer": "Perhaps I will leave tomorrow."
+        },
+        {
+          "question": "Completa: ___ we go?",
+          "options": [
+            "Shall",
+            "Willing",
+            "Do"
+          ],
+          "answer": "Shall"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I will have a steak.",
+            "I will having a steak.",
+            "I have will a steak."
+          ],
+          "answer": "I will have a steak."
+        },
+        {
+          "question": "Completa: It ___ rain later, I think.",
+          "options": [
+            "will",
+            "did",
+            "does"
+          ],
+          "answer": "will"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Present Continuous (Future Use)",
+      "drills": [
+        {
+          "question": "Completa: I ___ an exam in October.",
+          "options": [
+            "am taking",
+            "take",
+            "will take always"
+          ],
+          "answer": "am taking"
+        },
+        {
+          "question": "Completa: We ___ by train tomorrow.",
+          "options": [
+            "are leaving",
+            "leave yesterday",
+            "will leaving"
+          ],
+          "answer": "are leaving"
+        },
+        {
+          "question": "Completa: Bob ___ Susan this evening.",
+          "options": [
+            "is meeting",
+            "meets yesterday",
+            "will meets"
+          ],
+          "answer": "is meeting"
+        },
+        {
+          "question": "Quale frase indica un programma preciso?",
+          "options": [
+            "I'm leaving tomorrow.",
+            "I will maybe leave.",
+            "I left tomorrow."
+          ],
+          "answer": "I'm leaving tomorrow."
+        },
+        {
+          "question": "Forma negativa: She is meeting Tom tonight.",
+          "options": [
+            "She isn't meeting Tom tonight.",
+            "She doesn't meeting Tom tonight.",
+            "She not meeting Tom tonight."
+          ],
+          "answer": "She isn't meeting Tom tonight."
+        },
+        {
+          "question": "Forma interrogativa: You are writing a letter tomorrow.",
+          "options": [
+            "Are you writing a letter tomorrow?",
+            "Do you writing a letter tomorrow?",
+            "You are writing a letter tomorrow?"
+          ],
+          "answer": "Are you writing a letter tomorrow?"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I am meeting Anna on Friday.",
+            "I meeting Anna on Friday.",
+            "I am meet Anna on Friday."
+          ],
+          "answer": "I am meeting Anna on Friday."
+        },
+        {
+          "question": "Completa: They ___ dinner with us tonight.",
+          "options": [
+            "are having",
+            "have yesterday",
+            "will having"
+          ],
+          "answer": "are having"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "He is flying to Rome next week.",
+            "He flying to Rome next week.",
+            "He is fly to Rome next week."
+          ],
+          "answer": "He is flying to Rome next week."
+        },
+        {
+          "question": "Completa: We ___ at 8 tomorrow morning.",
+          "options": [
+            "are starting",
+            "started",
+            "starts"
+          ],
+          "answer": "are starting"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "To Be Going To + Infinitive",
+      "drills": [
+        {
+          "question": "Completa: I ___ going to take an exam in October.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am"
+        },
+        {
+          "question": "Completa: She ___ going to leave tomorrow.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "question": "Completa: They ___ going to meet us tonight.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "are"
+        },
+        {
+          "question": "Quale frase esprime un'intenzione?",
+          "options": [
+            "I'm going to study tonight.",
+            "I studied tonight.",
+            "I study last night."
+          ],
+          "answer": "I'm going to study tonight."
+        },
+        {
+          "question": "Completa: Look at the clouds! It ___ going to rain.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "question": "Forma negativa: I am going to leave.",
+          "options": [
+            "I am not going to leave.",
+            "I don't going to leave.",
+            "I not am going to leave."
+          ],
+          "answer": "I am not going to leave."
+        },
+        {
+          "question": "Forma interrogativa: Bob is going to meet Susan tonight.",
+          "options": [
+            "Is Bob going to meet Susan tonight?",
+            "Does Bob going to meet Susan tonight?",
+            "Bob is going to meet Susan tonight?"
+          ],
+          "answer": "Is Bob going to meet Susan tonight?"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "We are going to travel in July.",
+            "We going to travel in July.",
+            "We are go to travel in July."
+          ],
+          "answer": "We are going to travel in July."
+        },
+        {
+          "question": "Completa: Tom ___ going to call you later.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "question": "Quale frase parla di una previsione basata su ciò che vedi?",
+          "options": [
+            "It is going to rain.",
+            "It rained yesterday.",
+            "It rains every day."
+          ],
+          "answer": "It is going to rain."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Can",
+      "drills": [
+        {
+          "question": "Completa: I ___ swim.",
+          "options": [
+            "can",
+            "am",
+            "do"
+          ],
+          "answer": "can"
+        },
+        {
+          "question": "Completa: Mark ___ speak English very well.",
+          "options": [
+            "can",
+            "is",
+            "does"
+          ],
+          "answer": "can"
+        },
+        {
+          "question": "Completa: ___ I take the car?",
+          "options": [
+            "Can",
+            "Do",
+            "Am"
+          ],
+          "answer": "Can"
+        },
+        {
+          "question": "Forma negativa: You can smoke here.",
+          "options": [
+            "You can't smoke here.",
+            "You don't can smoke here.",
+            "You not can smoke here."
+          ],
+          "answer": "You can't smoke here."
+        },
+        {
+          "question": "Quale frase parla di abilità?",
+          "options": [
+            "I can play the guitar.",
+            "I am playing the guitar yesterday.",
+            "I played the guitar tomorrow."
+          ],
+          "answer": "I can play the guitar."
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "She can to dance.",
+            "She can dance.",
+            "She cans dance."
+          ],
+          "answer": "She can dance."
+        },
+        {
+          "question": "Completa: I ___ see him from here.",
+          "options": [
+            "can",
+            "am",
+            "have"
+          ],
+          "answer": "can"
+        },
+        {
+          "question": "Quale frase parla di permesso?",
+          "options": [
+            "Can I open the window?",
+            "I open the window yesterday.",
+            "I am opening the window every day."
+          ],
+          "answer": "Can I open the window?"
+        },
+        {
+          "question": "Quale forma è corretta per il passato di abilità generale?",
+          "options": [
+            "could",
+            "canned",
+            "caned"
+          ],
+          "answer": "could"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "I won't be able to come tomorrow.",
+            "I won't can come tomorrow.",
+            "I no can come tomorrow."
+          ],
+          "answer": "I won't be able to come tomorrow."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Prepositions of Place",
+      "drills": [
+        {
+          "question": "Completa: I live ___ Italy.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "question": "Completa: He is ___ home.",
+          "options": [
+            "in",
+            "at",
+            "on"
+          ],
+          "answer": "at"
+        },
+        {
+          "question": "Completa: The book is ___ the desk.",
+          "options": [
+            "on",
+            "in",
+            "under"
+          ],
+          "answer": "on"
+        },
+        {
+          "question": "Completa: The cat is ___ the table.",
+          "options": [
+            "under",
+            "on",
+            "into"
+          ],
+          "answer": "under"
+        },
+        {
+          "question": "Completa: Sarah is sitting ___ Robert.",
+          "options": [
+            "next to",
+            "through",
+            "onto"
+          ],
+          "answer": "next to"
+        },
+        {
+          "question": "Completa: Susan is sitting ___ Mary and John.",
+          "options": [
+            "between",
+            "among",
+            "across"
+          ],
+          "answer": "between"
+        },
+        {
+          "question": "Completa: He went ___ the house.",
+          "options": [
+            "into",
+            "in",
+            "at"
+          ],
+          "answer": "into"
+        },
+        {
+          "question": "Completa: I walked ___ the end of the road.",
+          "options": [
+            "to",
+            "at",
+            "on"
+          ],
+          "answer": "to"
+        },
+        {
+          "question": "Completa: The bookshop is right ___ the street.",
+          "options": [
+            "across",
+            "among",
+            "behind"
+          ],
+          "answer": "across"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "The picture is above the door.",
+            "The picture is into the door.",
+            "The picture is from the door."
+          ],
+          "answer": "The picture is above the door."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Prepositions of Time",
+      "drills": [
+        {
+          "question": "Completa: I was born ___ November.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in"
+        },
+        {
+          "question": "Completa: We meet ___ Monday.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "question": "Completa: The lesson starts ___ 5 o'clock.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        },
+        {
+          "question": "Completa: I get up early ___ the morning.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": "in"
+        },
+        {
+          "question": "Completa: I don't go out ___ night.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answer": "at"
+        },
+        {
+          "question": "Completa: The train was ___ time.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "question": "Completa: The film will start ___ ten minutes.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in"
+        },
+        {
+          "question": "Completa: I must finish this by next Saturday. 'By' significa:",
+          "options": [
+            "entro",
+            "durante",
+            "da"
+          ],
+          "answer": "entro"
+        },
+        {
+          "question": "Completa: I work ___ 8 o'clock ___ 5 o'clock.",
+          "options": [
+            "from / to",
+            "in / at",
+            "on / in"
+          ],
+          "answer": "from / to"
+        },
+        {
+          "question": "Completa: I have lived here ___ 2019.",
+          "options": [
+            "for",
+            "since",
+            "during"
+          ],
+          "answer": "since"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Should / Ought",
+      "drills": [
+        {
+          "question": "Completa: You ___ drive so fast.",
+          "options": [
+            "shouldn't",
+            "don't should",
+            "not should"
+          ],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "Completa: You ___ be more careful.",
+          "options": [
+            "ought to",
+            "ought",
+            "should to"
+          ],
+          "answer": "ought to"
+        },
+        {
+          "question": "Quale frase dà un consiglio?",
+          "options": [
+            "You should rest.",
+            "You rest yesterday.",
+            "You are resting now."
+          ],
+          "answer": "You should rest."
+        },
+        {
+          "question": "Forma negativa corretta con should:",
+          "options": [
+            "shouldn't",
+            "don't should",
+            "not should"
+          ],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "You ought be careful.",
+            "You ought to be careful.",
+            "You ought careful."
+          ],
+          "answer": "You ought to be careful."
+        },
+        {
+          "question": "Completa: He ___ work till midnight every night.",
+          "options": [
+            "ought not",
+            "ought not to",
+            "not ought"
+          ],
+          "answer": "ought not"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "You should to study more.",
+            "You should study more.",
+            "You should studying more."
+          ],
+          "answer": "You should study more."
+        },
+        {
+          "question": "Quale frase esprime consiglio formale?",
+          "options": [
+            "You ought to see a doctor.",
+            "You ought see a doctor.",
+            "You ought seeing a doctor."
+          ],
+          "answer": "You ought to see a doctor."
+        },
+        {
+          "question": "Completa: We ___ leave now if we want to be on time.",
+          "options": [
+            "should",
+            "are",
+            "did"
+          ],
+          "answer": "should"
+        },
+        {
+          "question": "Quale frase è corretta?",
+          "options": [
+            "She shouldn't smoke.",
+            "She doesn't should smoke.",
+            "She not should smoke."
+          ],
+          "answer": "She shouldn't smoke."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Question Tags",
+      "drills": [
+        {
+          "question": "Completa: Mary is studying, ___?",
+          "options": [
+            "isn't she",
+            "doesn't she",
+            "aren't she"
+          ],
+          "answer": "isn't she"
+        },
+        {
+          "question": "Completa: You worked hard yesterday, ___?",
+          "options": [
+            "didn't you",
+            "don't you",
+            "weren't you"
+          ],
+          "answer": "didn't you"
+        },
+        {
+          "question": "Completa: You haven't gone out today, ___?",
+          "options": [
+            "haven't you",
+            "have you",
+            "did you"
+          ],
+          "answer": "have you"
+        },
+        {
+          "question": "Completa: He is tired, ___?",
+          "options": [
+            "isn't he",
+            "doesn't he",
+            "wasn't he"
+          ],
+          "answer": "isn't he"
+        },
+        {
+          "question": "Completa: They can swim, ___?",
+          "options": [
+            "can't they",
+            "don't they",
+            "isn't they"
+          ],
+          "answer": "can't they"
+        },
+        {
+          "question": "Completa: She doesn't like coffee, ___?",
+          "options": [
+            "does she",
+            "doesn't she",
+            "is she"
+          ],
+          "answer": "does she"
+        },
+        {
+          "question": "Completa: Let's have pizza tonight, ___?",
+          "options": [
+            "shall we",
+            "will we",
+            "do we"
+          ],
+          "answer": "shall we"
+        },
+        {
+          "question": "Completa: Close the window, ___?",
+          "options": [
+            "will you",
+            "shall you",
+            "do you"
+          ],
+          "answer": "will you"
+        },
+        {
+          "question": "Quale regola è corretta?",
+          "options": [
+            "Frase affermativa + tag negativa",
+            "Frase affermativa + tag affermativa",
+            "Frase negativa + tag negativa"
+          ],
+          "answer": "Frase affermativa + tag negativa"
+        },
+        {
+          "question": "Completa: It was cold, ___?",
+          "options": [
+            "wasn't it",
+            "didn't it",
+            "isn't it"
+          ],
+          "answer": "wasn't it"
+        }
+      ]
+    }
+  ]
+}

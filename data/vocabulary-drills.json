@@ -1,0 +1,228 @@
+{
+  "categories": [
+    {
+      "label": "1. Ingredienti",
+      "titleEn": "Ingredients",
+      "drills": [
+        {
+          "question": "Come si traduce 'farina'?",
+          "options": [
+            "flour",
+            "flower",
+            "flavor"
+          ],
+          "answer": "flour",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'olio d'oliva'?",
+          "options": [
+            "olive oil",
+            "oil olive",
+            "olives juice"
+          ],
+          "answer": "olive oil",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'formaggio grattugiato'?",
+          "options": [
+            "grated cheese",
+            "ground cheese",
+            "cream cheese"
+          ],
+          "answer": "grated cheese",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'rosmarino'?",
+          "options": [
+            "rosemary",
+            "sage",
+            "thyme"
+          ],
+          "answer": "rosemary",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Completa: 'A pinch of ___' (un pizzico di sale).",
+          "options": [
+            "salt",
+            "sugar",
+            "pepper"
+          ],
+          "answer": "salt",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "2. Oggetti di ristorante",
+      "titleEn": "Restaurant Objects",
+      "drills": [
+        {
+          "question": "Come si traduce 'tovagliolo'?",
+          "options": [
+            "napkin",
+            "tablecloth",
+            "tray"
+          ],
+          "answer": "napkin",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'vassoio'?",
+          "options": [
+            "tray",
+            "plate",
+            "spoon"
+          ],
+          "answer": "tray",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'scontrino'?",
+          "options": [
+            "receipt",
+            "recipe",
+            "billboard"
+          ],
+          "answer": "receipt",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'posate'?",
+          "options": [
+            "cutlery",
+            "crockery",
+            "napkins"
+          ],
+          "answer": "cutlery",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Quale parola indica il 'vassoio del conto'?",
+          "options": [
+            "bill tray",
+            "bill plate",
+            "cash dish"
+          ],
+          "answer": "bill tray",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "3. Modi di dire",
+      "titleEn": "Useful Expressions",
+      "drills": [
+        {
+          "question": "Come si traduce 'Posso prendere il suo ordine?'",
+          "options": [
+            "Can I take your order?",
+            "Can I pay your order?",
+            "Could you order me?"
+          ],
+          "answer": "Can I take your order?",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Buon appetito'?",
+          "options": [
+            "Enjoy your meal",
+            "Good hunger",
+            "Happy dinner"
+          ],
+          "answer": "Enjoy your meal",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'conto separato'?",
+          "options": [
+            "shared bill",
+            "separate bill",
+            "simple bill"
+          ],
+          "answer": "separate bill",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Un attimo e arrivo subito'?",
+          "options": [
+            "One moment, I'll be right with you.",
+            "Wait and I come now.",
+            "One minute and I arrive here."
+          ],
+          "answer": "One moment, I'll be right with you.",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Le porto subito il menù'?",
+          "options": [
+            "I'll bring you the menu right away.",
+            "I carry now your menu.",
+            "I bring menu in a while maybe."
+          ],
+          "answer": "I'll bring you the menu right away.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "4. Gentilezza",
+      "titleEn": "Politeness",
+      "drills": [
+        {
+          "question": "Completa: ___ you like some water?",
+          "options": [
+            "Would",
+            "Do",
+            "Are"
+          ],
+          "answer": "Would",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Quale frase e piu gentile?",
+          "options": [
+            "Wait here.",
+            "Could you wait here, please?",
+            "You wait here now."
+          ],
+          "answer": "Could you wait here, please?",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: Thank you very ___",
+          "options": [
+            "many",
+            "much",
+            "lot"
+          ],
+          "answer": "much",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Quale formula è più professionale?",
+          "options": [
+            "No problem.",
+            "My pleasure.",
+            "Yeah, sure."
+          ],
+          "answer": "My pleasure.",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Completa: If you need anything, please let me ___.",
+          "options": [
+            "know",
+            "to know",
+            "knowing"
+          ],
+          "answer": "know",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

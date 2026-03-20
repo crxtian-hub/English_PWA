@@ -1,0 +1,428 @@
+{
+  "categories": [
+    {
+      "label": "1. Ingredienti",
+      "titleEn": "Ingredients",
+      "drills": [
+        {
+          "question": "Come si traduce 'mozzarella'?",
+          "options": [
+            "mozzarella",
+            "cheddar",
+            "gouda"
+          ],
+          "answer": "mozzarella",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'burro'?",
+          "options": [
+            "butter",
+            "milk",
+            "cream"
+          ],
+          "answer": "butter",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'rosmarino'?",
+          "options": [
+            "rosemary",
+            "sage",
+            "thyme"
+          ],
+          "answer": "rosemary",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'farina'?",
+          "options": [
+            "flour",
+            "flower",
+            "flavor"
+          ],
+          "answer": "flour",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'formaggio grattugiato'?",
+          "options": [
+            "grated cheese",
+            "ground cheese",
+            "cream cheese"
+          ],
+          "answer": "grated cheese",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'acqua minerale'?",
+          "options": [
+            "mineral water",
+            "sparkling water",
+            "tap water"
+          ],
+          "answer": "mineral water",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'aceto'?",
+          "options": [
+            "vinegar",
+            "oil",
+            "lemon"
+          ],
+          "answer": "vinegar",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'olio d'oliva'?",
+          "options": [
+            "olive oil",
+            "oil olive",
+            "olives juice"
+          ],
+          "answer": "olive oil",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'A pinch of ___' (un pizzico di sale).",
+          "options": [
+            "salt",
+            "sugar",
+            "pepper"
+          ],
+          "answer": "salt",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Completa: 'Grated ___' (formaggio grattugiato).",
+          "options": [
+            "cheese",
+            "butter",
+            "sugar"
+          ],
+          "answer": "cheese",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "2. Oggetti di ristorante",
+      "titleEn": "Restaurant Objects",
+      "drills": [
+        {
+          "question": "Come si traduce 'menu'?",
+          "options": [
+            "menu",
+            "dish",
+            "bill"
+          ],
+          "answer": "menu",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'forchetta'?",
+          "options": [
+            "fork",
+            "spoon",
+            "knife"
+          ],
+          "answer": "fork",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'bicchiere'?",
+          "options": [
+            "glass",
+            "cup",
+            "bowl"
+          ],
+          "answer": "glass",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'piatto'?",
+          "options": [
+            "plate",
+            "bowl",
+            "tray"
+          ],
+          "answer": "plate",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'tovagliolo'?",
+          "options": [
+            "napkin",
+            "tablecloth",
+            "placemat"
+          ],
+          "answer": "napkin",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'cameriere'?",
+          "options": [
+            "waiter",
+            "chef",
+            "bartender"
+          ],
+          "answer": "waiter",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'Can I have a ___ please?' (posso avere un coltello, per favore?).",
+          "options": [
+            "knife",
+            "spoon",
+            "fork"
+          ],
+          "answer": "knife",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'servizio'?",
+          "options": [
+            "service",
+            "tip",
+            "order"
+          ],
+          "answer": "service",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'Can you pass the ___?' (puoi passarmi il sale?).",
+          "options": [
+            "salt",
+            "pepper",
+            "knife"
+          ],
+          "answer": "salt",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Completa: 'The ___ is on the table.' (il menu è sul tavolo).",
+          "options": [
+            "menu",
+            "plate",
+            "fork"
+          ],
+          "answer": "menu",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "3. Modi di dire",
+      "titleEn": "Idiomatic Expressions",
+      "drills": [
+        {
+          "question": "Come si traduce 'Benvenuto!'?",
+          "options": [
+            "Welcome!",
+            "Hello!",
+            "Hi there!"
+          ],
+          "answer": "Welcome!",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Posso prendere il conto, per favore?'",
+          "options": [
+            "Can I have the bill, please?",
+            "Can I get the bill, please?",
+            "Can I ask for the bill, please?"
+          ],
+          "answer": "Can I have the bill, please?",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Mi scuso per il ritardo.'",
+          "options": [
+            "Sorry for the delay.",
+            "Excuse me for the delay.",
+            "I apologize for the delay."
+          ],
+          "answer": "Sorry for the delay.",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Posso aiutarti?'",
+          "options": [
+            "Can I help you?",
+            "May I help you?",
+            "Could I help you?"
+          ],
+          "answer": "Can I help you?",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Cosa desideri?'",
+          "options": [
+            "What would you like?",
+            "What do you want?",
+            "What do you desire?"
+          ],
+          "answer": "What would you like?",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'How can I ___ you?' (come posso aiutarti?).",
+          "options": [
+            "help",
+            "assist",
+            "serve"
+          ],
+          "answer": "help",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Tutto è ok?'",
+          "options": [
+            "Is everything okay?",
+            "Is everything good?",
+            "Everything okay?"
+          ],
+          "answer": "Is everything okay?",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Qual è il piatto del giorno?'",
+          "options": [
+            "What is today's special?",
+            "What is the special today?",
+            "What is the meal of today?"
+          ],
+          "answer": "What is today's special?",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'It was nice to ___ you.' (è stato bello conoscerti).",
+          "options": [
+            "meet",
+            "know",
+            "see"
+          ],
+          "answer": "meet",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Come si traduce 'Mi scuso per il disguido.'",
+          "options": [
+            "I apologize for the inconvenience.",
+            "Sorry for the misunderstanding.",
+            "Excuse me for the trouble."
+          ],
+          "answer": "I apologize for the inconvenience.",
+          "difficulty": "hard"
+        }
+      ]
+    },
+    {
+      "label": "4. Gentilezza",
+      "titleEn": "Politeness",
+      "drills": [
+        {
+          "question": "Come si traduce 'mi scuso'?",
+          "options": [
+            "sorry",
+            "excuse me",
+            "thank you"
+          ],
+          "answer": "sorry",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'grazie'?",
+          "options": [
+            "thanks",
+            "please",
+            "excuse me"
+          ],
+          "answer": "thanks",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'per favore'?",
+          "options": [
+            "please",
+            "thank you",
+            "sorry"
+          ],
+          "answer": "please",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'prego'?",
+          "options": [
+            "you're welcome",
+            "please",
+            "excuse me"
+          ],
+          "answer": "you're welcome",
+          "difficulty": "easy"
+        },
+        {
+          "question": "Come si traduce 'Posso aiutarti?'",
+          "options": [
+            "Can I help you?",
+            "May I help you?",
+            "Do you need help?"
+          ],
+          "answer": "Can I help you?",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Mi scuso per il disguido.'",
+          "options": [
+            "I apologize for the inconvenience.",
+            "Sorry for the delay.",
+            "Excuse me for the trouble."
+          ],
+          "answer": "I apologize for the inconvenience.",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Come si traduce 'Scusami se ti disturbo.'",
+          "options": [
+            "Sorry to bother you.",
+            "Excuse me for disturbing you.",
+            "Sorry for interrupting you."
+          ],
+          "answer": "Sorry to bother you.",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Completa: 'Thank you for ___ me.' (grazie per aver aiutato me).",
+          "options": [
+            "helping",
+            "help",
+            "assisting"
+          ],
+          "answer": "helping",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Come si traduce 'Spero che tu abbia una buona giornata.'",
+          "options": [
+            "I hope you have a good day.",
+            "I hope your day is good.",
+            "Have a good day, I hope."
+          ],
+          "answer": "I hope you have a good day.",
+          "difficulty": "hard"
+        },
+        {
+          "question": "Completa: 'Excuse me, ___ I ask you a question?' (Posso farti una domanda?).",
+          "options": [
+            "can",
+            "may",
+            "do"
+          ],
+          "answer": "may",
+          "difficulty": "hard"
+        }
+      ]
+    }
+  ]
+}
