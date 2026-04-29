@@ -2332,19 +2332,89 @@ function normalizeItalianTranslation(candidateText, sourceEnglishText) {
     return getItalianFallbackFromEnglish(sourceEnglishText);
 }
 
+function normalizeConversationReplyText(text) {
+    return String(text || "")
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}\s]/gu, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+function getConversationCustomerIntentFromText(text) {
+    const line = normalizeConversationReplyText(text);
+    if (!line) {
+        return "generic";
+    }
+    if (line.includes("reservation") || line.includes("booking") || line.includes("table")) {
+        return "reservation";
+    }
+    if (
+        line.includes("friend") ||
+        line.includes("another") ||
+        line.includes("also") ||
+        line.includes("too") ||
+        line.includes("as well") ||
+        line.includes("same for") ||
+        line.includes("one more")
+    ) {
+        return "additional";
+    }
+    if (
+        line.includes("wine") ||
+        line.includes("drink") ||
+        line.includes("water") ||
+        line.includes("beer") ||
+        line.includes("coffee") ||
+        line.includes("tea") ||
+        line.includes("juice")
+    ) {
+        return "drinks";
+    }
+    if (line.includes("recommend") || line.includes("suggest")) {
+        return "recommendation";
+    }
+    if (line.includes("vegetarian") || line.includes("vegan") || line.includes("allerg") || line.includes("fish")) {
+        return "dietary";
+    }
+    if (line.includes("starter") || line.includes("main") || line.includes("dessert") || line.includes("bill") || line.includes("check")) {
+        return "service";
+    }
+    return "generic";
+}
+
 function getContextualFallbackTipEn(scenarioKey, customerReplyEn) {
-    const line = String(customerReplyEn || "").trim().toLowerCase();
-    if (line.includes("reservation") || line.includes("rossi")) {
+    const line = normalizeConversationReplyText(customerReplyEn);
+    const intent = getConversationCustomerIntentFromText(customerReplyEn);
+
+    if (intent === "reservation" || line.includes("rossi")) {
         return "Perfect, thank you. Please follow me to your table.";
     }
-    if (line.includes("what do you recommend") || line.includes("recommendation")) {
+    if (intent === "recommendation") {
         return "Of course. Would you prefer fish, meat, or a vegetarian option?";
     }
-    if (line.includes("italian")) {
+    if (intent === "dietary") {
+        return "Certainly. Let me check the ingredients for you.";
+    }
+    if (intent === "service" && (line.includes("bill") || line.includes("check"))) {
+        return "Certainly. I can bring the bill right away.";
+    }
+    if (intent === "service" && line.includes("dessert")) {
+        return "Certainly. Would you like to see the dessert menu?";
+    }
+    if (intent === "service" && line.includes("starter")) {
+        return "Certainly. I can bring the starter menu.";
+    }
+    if (intent === "drinks" && intent !== "additional") {
         return "Lovely. Would you like to start with still or sparkling water?";
     }
-    if (line.includes("ready to order")) {
-        return "Great. What would you like to have for your starter?";
+    if (intent === "additional") {
+        if (line.includes("wine") || line.includes("drink") || line.includes("water") || line.includes("beer")) {
+            return "Certainly. I can bring another glass for your friend too.";
+        }
+        return "Certainly. I can add one more for your friend.";
+    }
+    if (line.includes("ready to order") || line.includes("have a glass") || line.includes("i'll have")) {
+        return "Great. What would you like to order next?";
     }
     if (scenarioKey === "order") {
         return "Are you ready to order, or would you like a few more minutes?";
@@ -2370,13 +2440,78 @@ function getContextualFallbackTipIt(scenarioKey, customerReplyEn) {
     if (normalized.includes("starter")) {
         return "Ottimo. Cosa desiderate come antipasto?";
     }
+    if (normalized.includes("bill")) {
+        return "Certamente. Posso portare il conto subito.";
+    }
+    if (normalized.includes("dessert menu")) {
+        return "Certamente. Vuole vedere il menu dei dessert?";
+    }
     if (normalized.includes("few more minutes")) {
         return "Siete pronti per ordinare o preferite ancora qualche minuto?";
     }
     if (normalized.includes("local dish")) {
         return "Vuole un consiglio su un piatto locale?";
     }
+    if (normalized.includes("another glass")) {
+        return "Certamente. Posso portare un altro bicchiere anche per il suo amico.";
+    }
     return "Benvenuti. Posso avere il nome della prenotazione, per favore?";
+}
+
+function isGenericMatteoTip(text) {
+    const line = normalizeConversationReplyText(text);
+    if (!line) {
+        return true;
+    }
+    const genericPatterns = [
+        "welcome",
+        "may i have your reservation name",
+        "can i have your reservation name",
+        "are you ready to order",
+        "would you like a few more minutes",
+        "please follow me",
+        "what would you like to order next",
+        "would you like to start with still or sparkling water"
+    ];
+    return genericPatterns.some((pattern) => line.includes(pattern));
+}
+
+async function requestMediumSupportFromAI(customerEn, scenarioKey) {
+    const clean = String(customerEn || "").trim();
+    if (!clean) {
+        return "";
+    }
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), CONVERSATION_SUPPORT_TIMEOUT_MS);
+    try {
+        const content = await requestConversationChat(
+            [
+                {
+                    role: "system",
+                    content: [
+                        "You are an English coach for restaurant roleplay.",
+                        "Return only one short sentence.",
+                        "The sentence must be Matteo speaking as the waiter in first person.",
+                        "Do not use greetings unless the customer line is an opening greeting.",
+                        "Make it concrete and directly related to the customer's latest line."
+                    ].join(" ")
+                },
+                {
+                    role: "user",
+                    content: [
+                        `Scenario key: ${scenarioKey}`,
+                        `Customer line (EN): ${clean}`
+                    ].join("\n")
+                }
+            ],
+            controller.signal
+        );
+        return String(content || "").trim();
+    } catch {
+        return "";
+    } finally {
+        clearTimeout(timeoutId);
+    }
 }
 
 async function requestCustomerTranslationFromAI(customerEn) {
@@ -2413,13 +2548,12 @@ async function ensureConversationSupportFields(parsedReply, scenarioKey) {
     if (difficulty !== "easy" && difficulty !== "medium") {
         return parsedReply;
     }
-    if (difficulty === "medium" && parsedReply.tipEn) {
-        return parsedReply;
-    }
     if (difficulty === "medium") {
+        const directTip = parsedReply.tipEn && !isGenericMatteoTip(parsedReply.tipEn) ? parsedReply.tipEn : "";
+        const aiTip = directTip || (await requestMediumSupportFromAI(parsedReply.spokenEn, scenarioKey));
         return {
             ...parsedReply,
-            tipEn: getContextualFallbackTipEn(scenarioKey, parsedReply.spokenEn)
+            tipEn: aiTip || getContextualFallbackTipEn(scenarioKey, parsedReply.spokenEn)
         };
     }
     if (
@@ -2632,6 +2766,15 @@ async function requestOllamaGenerate(model, systemPrompt, userPrompt, signal) {
 }
 
 async function requestConversationChat(messages, signal) {
+    try {
+        return await requestLocalOllamaReply(messages, signal);
+    } catch (localError) {
+        const localMessage = localError instanceof Error ? localError.message : "";
+        if (localError?.name === "AbortError" || /timeout/i.test(localMessage)) {
+            throw localError;
+        }
+    }
+
     let response;
     try {
         response = await fetch(CONVERSATION_PROXY_URL, {
@@ -2721,6 +2864,47 @@ function buildGeneratePromptFromMessages(messages) {
         .map((msg) => `${String(msg.role || "user").toUpperCase()}: ${String(msg.content || "").trim()}`)
         .join("\n");
     return `${rows}\nASSISTANT:`;
+}
+
+function getSystemPromptFromMessages(messages) {
+    const systemMessage = Array.isArray(messages)
+        ? messages.find(
+              (msg) => msg?.role === "system" && typeof msg?.content === "string" && msg.content.trim()
+          )
+        : null;
+    return String(systemMessage?.content || "").trim();
+}
+
+async function requestLocalOllamaReply(messages, signal) {
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), OLLAMA_REQUEST_TIMEOUT_MS);
+    const abortFromOuterSignal = () => controller.abort();
+    if (signal) {
+        if (signal.aborted) {
+            controller.abort();
+        } else {
+            signal.addEventListener("abort", abortFromOuterSignal, { once: true });
+        }
+    }
+    try {
+        const modelName = await resolveOllamaModel(controller.signal);
+        try {
+            return await requestOllamaChat(modelName, messages, controller.signal);
+        } catch (chatError) {
+            const chatMessage = chatError instanceof Error ? chatError.message : "";
+            if (!/HTTP 404/.test(chatMessage)) {
+                throw chatError;
+            }
+            const systemPrompt = getSystemPromptFromMessages(messages);
+            const prompt = buildGeneratePromptFromMessages(messages);
+            return await requestOllamaGenerate(modelName, systemPrompt, prompt, controller.signal);
+        }
+    } finally {
+        if (signal) {
+            signal.removeEventListener("abort", abortFromOuterSignal);
+        }
+        clearTimeout(timeoutId);
+    }
 }
 
 async function requestOllamaLiveAssistantReply(messages) {
