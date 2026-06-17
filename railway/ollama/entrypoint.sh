@@ -24,7 +24,7 @@ if [ "$READY" -ne 1 ]; then
   exit 1
 fi
 
-MODELS="${OLLAMA_PRELOAD_MODELS:-llama3.2:latest,deepseek-r1:latest}"
+MODELS="${OLLAMA_PRELOAD_MODELS:-llama3.2:3b}"
 OLD_IFS="$IFS"
 IFS=','
 for model in $MODELS; do
